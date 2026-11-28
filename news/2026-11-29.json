@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "coverage": "美國時間 2026/11/28（週六，黑色星期五翌日）",
+  "title": "AI 資料中心熱潮搶走建築工人；Samsung One UI 9.5 測試「事後改拍攝角度」AI 功能",
+  "intro": "美國週六適逢黑色星期五連假，AI 新聞量很少，且 Bloomberg、Axios 等部分原文無法讀取、未確認的內容不予收錄，本期只收 2 則：CNBC 報導資料中心榮景造成美國建築技工短缺，The Verge 則報導 Samsung 疑似在測試可事後調整照片視角的 AI 功能。",
+  "items": [
+    {
+      "tag": "產業",
+      "title": "AI 資料中心熱潮搶走建築技工：德州阿比林電工一天流失 42 人",
+      "summary": "CNBC 報導，美國各地科技公司為了蓋 AI 資料中心，正在爭搶有限的電工、水管工等技工，連帶讓當地住宅營建的成本與工期上升。川普上週才說在海外蓋資料中心的美國公司將面臨「巨額稅金」，但勞動力不足是更現實的瓶頸。",
+      "points": [
+        "Associated Builders and Contractors 估計，營建業在 2026 年需要淨增 349,000 名工人才能跟上需求",
+        "阿比林一名電工師傅表示，曾有一家公司一天內流失 42 名員工，資料中心的薪水「至少是我們的三倍」",
+        "Meta、Google、Amazon 投入培訓計畫；Meta 與 ABC 合作的美國勞動力學院金額為 1.15 億美元",
+        "期中選舉中選民大幅支持限制資料中心的措施，德州當選州長 Gina Hinojosa 呼籲暫停興建，未來新案可能更難推動"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108558526-1795538783249-gene.jpg?v=1795538827&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+      },
+      "published": "2026-11-28T14:00:01Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Samsung 疑測試「Recompose」：拍完照後還能改變視角",
+      "summary": "The Verge 引述 Android Authority 的報導，One UI 9.5 測試版的程式碼中出現名為 Recompose 的功能，可能讓使用者在拍完照片後調整拍攝角度與透視。這是從程式碼推測的內容，Samsung 尚未正式發表。",
+      "points": [
+        "功能放在相簿編輯器的「移動」工具旁，可單指拖曳改變視角、雙指平移縮放旋轉，並用滑桿調整背景物件的遠近",
+        "依 Android Authority 的說法，系統先用深度圖把照片轉成 3D，再將畫面送到雲端，由生成式 AI 補上缺少的部分"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+      "imageCredit": "The Verge（Dominic Preston｜The Verge）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+      },
+      "published": "2026-11-28T18:54:58Z"
+    }
+  ]
+}
