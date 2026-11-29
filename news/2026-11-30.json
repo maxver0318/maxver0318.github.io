@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-30",
+  "coverage": "美國時間 2026/11/29（週日，感恩節連假最後一天）",
+  "title": "黃仁勳本週將赴國會作證；AI 排班工具成為英國醫院減輕行政負擔的新解方",
+  "intro": "美國週日適逢感恩節連假尾聲，AI 新聞量很少，且 TechCrunch 等部分原文無法讀取，未確認的內容不予收錄，本期只收 2 則：The Verge 報導 Nvidia 執行長黃仁勳本週將接受國會閉門詢問並出席參議院公開聽證，CNBC 則報導 AI 排班與文書工具在英國 NHS 的應用。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "黃仁勳本週赴國會作證：週二閉門、週四參議院公開聽證",
+      "summary": "The Verge 報導，Nvidia 執行長黃仁勳預定本週在國會兩院接受詢問。週二他將與三個眾議院委員會閉門會談，週四則要出席參議院銀行委員會的公開聽證。",
+      "points": [
+        "週二的閉門會談涵蓋眾議院情報與外交等委員會，議員預期會追問他與涉嫌為中國從事間諜活動的 Alice Huang 的關係，以及 Nvidia 把晶片賣給可能轉運至中國的中間商一事",
+        "Nvidia 法務長 Tim Teter 也將在週三的閉門會議中接受眾議院特別委員會質詢",
+        "報導指出，民主黨眾議員與參議院少數黨領袖舒默都不打算輕易放過此事，連共和黨議員也對黃仁勳回任 CEO 以及川普被指施壓讓他復職表示懷疑"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+      "imageCredit": "The Verge（The Verge／Getty Images）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+      },
+      "published": "2026-11-29T21:43:48Z"
+    },
+    {
+      "tag": "生活",
+      "title": "AI 排班與文書工具進入英國醫院：NHS 想用它解決「排班表」難題",
+      "summary": "CNBC 報導，醫療 AI 的討論多集中在影像判讀與研究，但英國多家新創認為，更大的機會在於排班、文書等行政負擔。業者以 AI 協助醫護排班、草擬病歷與評估文件，並稱可節省人力成本與時間。",
+      "points": [
+        "Patchwork Health 表示，英國近 60% 的 NHS 機構使用其產品，每個專科每年可為醫院省下約 25 萬英鎊（約 33.5 萬美元）的臨時人力成本（公司說法）",
+        "Beam 在 NHS Hampshire and Isle of Wight 的八週試行中，6 名臨床人員完成 96 份持續照護評估，速度快 55%，平均每份省下 112 分鐘（公司說法）",
+        "Alder Hey 兒童醫院與 Hartree 中心合作開發的排班系統，可自動考量休假、工作型態與技能來產生待命班表"
+      ],
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+      },
+      "published": "2026-11-29T06:00:02Z"
+    }
+  ]
+}
