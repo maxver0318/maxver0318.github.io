@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-01",
+  "coverage": "美國時間 2026/11/30（週一，網路星期一）",
+  "title": "Amodei 提 AI「速度限制」並延後下一代模型訓練；Nvidia 赴國會前加強晶片追蹤",
+  "intro": "美國週一最大的消息是 Anthropic 執行長 Amodei 發表立法五原則，並透露下一代模型的預訓練延到 1 月，OpenAI 領導層也發文呼應共同標準。Nvidia 在黃仁勳赴國會作證前擴大出口管制合規，Amazon 則在 re:Invent 推出 AI 文書三件組。另有 Anthropic 密碼學傳聞與 College Board 外洩事件，傳聞部分尚未獲證實。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "Amodei 發表立法五原則：提議 AI「速度限制」，下一代模型預訓練延到 1 月",
+      "summary": "CNBC 報導，Anthropic 執行長 Amodei 週一發表文章，提出可作為 AI 立法基礎的五項原則，包括風險評估標準、嚴格測試與稽核、在公司內部設置獨立評估員，以及放慢先進模型能力的推進速度、避免完全遞迴自我改進。他並透露 Anthropic 已把下一代模型的預訓練延後到 1 月。",
+      "points": [
+        "Amodei 主張設「速度限制」：一段期間內不得用最先進模型來強化下一代模型，建議 60～90 天，監管機關可延長；Anthropic 將先以 14 天等待期做實驗",
+        "Anthropic 本月稍早已發表 Claude Fable 5.2 與 Claude Mythos 5.2；11 月 19 日上市的 Anthropic 股價週一收盤大漲近 16%，首度回到 100 美元之上",
+        "OpenAI 的 Altman 與 Brockman 稍晚也發文，主張業界應共同訂定「超級智慧」標準，能力越過特定門檻前須有足夠防護"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108555372-1796055625019-108555372-1795102552807-gettyimages-2305321046-ANTHROPIC_IPO.jpg?v=1796056801&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+      },
+      "published": "2026-11-30T15:32:21Z"
+    },
+    {
+      "tag": "晶片",
+      "title": "黃仁勳赴國會前夕，Nvidia 擴大出口管制合規：要求新興雲端業者用晶片追蹤工具",
+      "summary": "CNBC 報導，Nvidia 週一宣布擴大國安與出口管制計畫，針對可能的「走私與轉運」推出晶片追蹤措施。非美國的 neocloud 業者將被要求使用 Fleet Intelligence 來追蹤並驗證晶片身分。",
+      "points": [
+        "Nvidia 表示該技術已用於至少 10 萬顆資料中心 GPU",
+        "公司將新增法遵長、資安長與全球情報暨國安副總",
+        "黃仁勳週二對三個眾議院委員會閉門說明，週四出席參議院銀行委員會公開聽證；Nvidia 本週也在華府舉行 GTC",
+        "兩位知情人士告訴 CNBC，Nvidia 要求客戶保證晶片不會裝在受限地區的資料中心，或被受限企業遠端使用"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108558510-17955382252025-12-03t204444z_113434763_rc279ia3tyb1_rtrmadp_0_nvidia-huang-congress.jpeg?v=1795538273&w=1920&h=1080",
+      "imageCredit": "CNBC（路透社）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+      },
+      "published": "2026-11-30T15:57:17Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Amazon 在 re:Invent 推出 AI 文書三件組 Quick Docs／Sheets／Slides，叫板微軟 Office",
+      "summary": "CNBC 報導，AWS 週一在 re:Invent 前後展示 Quick Docs 文書處理、Quick Sheets 試算表與 Quick Slides 簡報三款應用，直接對標 Word、Excel、PowerPoint。AWS 副總裁 Swami Sivasubramanian 說，團隊觀察到與 AI 代理協作時「Word 並不是合適的工具」才著手開發。",
+      "points": [
+        "Quick Sheets 可執行 500 多種函數，檔案能隨 AWS 資料庫的新紀錄自動更新",
+        "可匯入與匯出 Word、Excel、PowerPoint 檔案格式",
+        "Quick Docs 12 月開放預覽，Quick Sheets 與 Quick Slides 2027 年 1 月開始預覽；企業部署不另收費，但員工需有 AWS Quick 訂閱",
+        "網頁版之外，將與 HP 合作推出原生版本，並讓較輕的任務在 AI PC 本機執行"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108560397-1795978106948-gettyimages-2188101069-776246284_02_ujevay1k.jpeg?v=1795978172&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+      },
+      "published": "2026-11-30T08:01:01Z"
+    },
+    {
+      "tag": "研究",
+      "title": "Anthropic 密碼學「破解」傳聞發酵，原文論文尚未公布",
+      "summary": "The Verge 報導，Anthropic 工程師 Steve Weis 週末發出「Cryptography Incident Review Group」的神秘貼文，引發 AI 圈猜測 Anthropic 模型找到 RSA-2048 的弱點。Anthropic 未回應置評，傳聞中的論文也尚未發表，報導認為實際威脅可能比傳言小。",
+      "points": [
+        "該網站列出來自 Stanford、MIT、IBM Research 等機構的密碼學家，目標是處理重大「破解」的揭露方式",
+        "路透社週一報導，Anthropic 即將發布與後量子加密及其安全性相關的公告（知情人士說法）",
+        "部分密碼學者表示風險確實存在，但較偏長期，且與 RSA 無關；網路上對 RSA-2048 被破解的說法目前沒有證據"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "imageCredit": "The Verge（Cath Virginia／Getty Images）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+      },
+      "published": "2026-11-30T23:06:28Z"
+    },
+    {
+      "tag": "政策",
+      "title": "美國堵上晶片漏洞：中國 AI 模型的追趕勢頭會停下來嗎？",
+      "summary": "CNBC 分析，美國商務部 BIS 本月推出新規，要阻止中國企業取得位於中國境外資料中心的 Nvidia 晶片，等於封住中國 AI 實驗室長期仰賴的「租海外算力」做法。分析師認為新限制可能擴大中美頂尖模型之間的差距。",
+      "points": [
+        "Futurum Group 的 Nick Patience 指出，受衝擊最大的是前沿規模的訓練，例如 Z.ai 計畫中的 3 兆參數模型；較小的高效率開放權重模型在短期影響較小",
+        "路透社報導，Z.AI 的下一代旗艦模型進度落後，Moonshot 預期開發週期將拉長（CNBC 引述）",
+        "OpenAI 與 Anthropic 也在加強防範中國公司以蒸餾方式取得模型能力"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+      },
+      "published": "2026-11-29T23:03:44Z"
+    },
+    {
+      "tag": "生活",
+      "title": "College Board 資料外洩，疑有攻擊者使用「精密 AI 工具」",
+      "summary": "The Verge 報導，College Board 表示發生資料外洩，與 SAT、AP 考試相關的學生與專業人士的姓名與電子郵件外洩。該機構說攻擊者可能用了「精密 AI 工具」存取帳號建立與助學金申請系統，目前沒有證據顯示成績與考試內容資料庫被不當存取。",
+      "points": [
+        "College Board 向 NPR 表示事件「具有 ARTEX 協助的特徵」，這是一個日益被用於網路攻擊的開源 AI 平台",
+        "FBI 近期指出，該工具使部分入侵從鎖定目標到取得特權存取不到 3 小時",
+        "路透社報導，10 月許多資安公司因 AI 事件量增加 30% 到 100%",
+        "College Board 已暫停新帳號建立、暫時停用受影響帳號，並暫停 CSS Profile，現有用戶需重設密碼"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "imageCredit": "The Verge（The Verge）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+      },
+      "published": "2026-11-30T20:32:52Z"
+    },
+    {
+      "tag": "產業",
+      "title": "Sakana AI 執行長：基礎模型是史上貶值最快的資產，從頭訓練正變得可行",
+      "summary": "CNBC 報導，日本新創 Sakana AI 共同創辦人暨執行長 David Ha 在「Squawk Box Asia」表示，基礎模型貶值極快，但如今從頭訓練的成本已趨於可行。公司正在開發自家基礎模型 Sawara，並稱可用遠低於其他前沿實驗室的預算完成。",
+      "points": [
+        "Sawara 的較小版本將於 2027 年推出，專為地端部署設計，較大版本同年稍後發表",
+        "Ha 認為以 AI 輔助研究，可讓這項技術的效率提高 10 到 100 倍（其個人說法）",
+        "Sakana 由 Nvidia 參與 2024 年 9 月約 2 億美元的 A 輪募資"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108560503-1796013286356-gettyimages-2199976423-AFP_36YA3D9.jpeg?v=1796013301&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images／AFP）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html"
+      },
+      "published": "2026-11-30T07:20:26Z"
+    }
+  ]
+}
