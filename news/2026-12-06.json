@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-06",
+  "coverage": "美國時間 2026/12/05（週六）",
+  "title": "OpenAI 與 Anthropic 聯合聲明：加密數學弱點「非立即威脅」；Nvidia 延遲提交 10-Q",
+  "intro": "美國週六是週末，新聞量較少，本期整理 4 則。最大的消息是 OpenAI 與 Anthropic 就研究人員各自發現的加密數學弱點發表聯合聲明，強調不是立即威脅。Nvidia 錯過季報（10-Q）申報期限，加上週五 AI 類股因 OpenAI 營收報導重挫，市場情緒緊繃；另補充 Cognition 週四宣布的新一輪募資。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "OpenAI 與 Anthropic 聯合聲明：各自發現部分網路加密的數學弱點，但「不是立即威脅」",
+      "summary": "TechCrunch 報導，OpenAI 與 Anthropic 週六發表聯合聲明，說兩家公司的研究人員「分別」發現了保護網路的部分加密技術存在弱點。聲明強調這些弱點存在於底層數學、一直都在，對大眾並非立即威脅，並已與美國政府密切合作。",
+      "points": [
+        "本週稍早，NSA 與其他安全機構發表聲明，提到近期 AI 進展「不構成立即且廣泛的威脅」，同時呼籲產官界加速升級數位基礎建設；Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 隨後聯名表態支持",
+        "Cloudflare 執行長 Prince 在 X 上的貼文（後來刪除）引發猜測，比特幣等加密貨幣一度被拋售；社會學者 Tufekci 則認為這是「假警報」，但仍主張業界需要問責與標準",
+        "兩家公司表示已限制這些發現的存取、加強最強模型的安全，也不公開方法與確切發現時間；並稱新的後量子密碼標準採用不同數學原理，不受同樣弱點影響"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+      "imageCredit": "TechCrunch（Getty Images）",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      },
+      "published": "2026-12-05T20:22:40Z"
+    },
+    {
+      "tag": "晶片",
+      "title": "Nvidia 錯過 10-Q 申報期限，坦承財報內部控制存在重大缺失",
+      "summary": "CNBC 報導，Nvidia 週五表示將無法如期提交季度財報（10-Q），為 2006 年 9 月以來首次。公司在申報文件中說，董事會自 11 月 8 日起調查執行長黃仁勳與一名前 Megaspeed 主管的關係是否違反法律或公司政策，調查也涵蓋出口管制是否遭違反。",
+      "points": [
+        "Nvidia 指出發現財報內部控制有重大缺失、「未能建立適當的高層tone」（tone at the top）；預計最晚下週三提交 10-Q",
+        "公司同時重新評估國會聽證後的揭露內容，以及在台灣的產品出貨",
+        "Nvidia 週五股價下跌近 8%，11 月已下跌 25%，為 2022 年以來最差單月；CNBC 週六另報導，投資人帶著不安進入週末，擔心 10-Q 延遲是更多麻煩的徵兆"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108565065-1796422729930-gettyimages-2308121663-090a3139_ltnucw7h.jpeg?v=1796422804&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+      },
+      "related": [
+        {
+          "name": "CNBC",
+          "url": "https://cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+        }
+      ],
+      "published": "2026-12-04T21:50:39Z"
+    },
+    {
+      "tag": "市場",
+      "title": "WSJ：OpenAI 第四季營收落後內部目標，AI 類股週五重挫",
+      "summary": "CNBC 引述華爾街日報報導，OpenAI 11 月底的年化營收約 500 億美元，與兩個月前差不多，比內部目標低近 20%，原因包括 GPT-6.2 的上市反應平淡。報導後那斯達克週五下跌 2.37%。",
+      "points": [
+        "CoreWeave 跌 12.23%、Nebius 跌 11.49%、Iren 跌 11.17%；Arm 跌 10.15%、AMD 跌 8.01%、Broadcom 跌 7.82%、Intel 跌 7.22%",
+        "OpenAI 發言人回應：企業營收run rate 在第三季成長一倍、廣告業務快速擴張；知情人士也說內部目標可能波動",
+        "Anthropic 股價週五上漲 4.1%，週四收在 121.04 美元；OpenAI 據報已在 6 月秘密遞交 IPO 申請，可能 2027 年上市"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108260298-1777376883274-108260298-1770055713191-gettyimages-2255992809-boivin-notitle260116_npFWg.jpg?v=1779296408&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+      },
+      "published": "2026-12-04T09:13:38Z"
+    },
+    {
+      "tag": "產業",
+      "title": "AI 寫程式新創 Cognition 募資逾 30 億美元，估值 780 億美元",
+      "summary": "TechCrunch 報導，Devin 開發商 Cognition 週四宣布募得超過 30 億美元，估值 780 億美元，投資方包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 與 Avenir。這是它在 9 月以 480 億美元估值募資 20 億美元後，三個月內的又一輪。",
+      "points": [
+        "公司表示年化營收從 9 月的近 9 億美元成長到超過 14 億美元，用來說明估值躍升",
+        "5 月時估值為 260 億美元（募資 10 億美元），半年內累計募資逾 60 億美元、估值成長為三倍"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+      "imageCredit": "TechCrunch（Cognition 提供）",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+      },
+      "published": "2026-12-03T21:43:28Z"
+    }
+  ]
+}

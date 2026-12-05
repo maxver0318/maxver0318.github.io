@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2026-12-06",
+      "title": "OpenAI 與 Anthropic 聯合聲明：加密數學弱點「非立即威脅」；Nvidia 延遲提交 10-Q",
+      "count": 4
+    },
+    {
       "date": "2026-12-01",
       "title": "Amodei 提 AI「速度限制」並延後下一代模型訓練；Nvidia 赴國會前加強晶片追蹤",
       "count": 7
