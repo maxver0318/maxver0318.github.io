@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-07",
+  "coverage": "美國時間 2026/12/06（週日）",
+  "title": "OpenAI 與 Anthropic 提前至 2027 上半年遷移後量子加密；司法部長：Nvidia 無犯罪證據但調查持續",
+  "intro": "美國週日是週末，本期整理 6 則。最大的消息是 OpenAI 與 Anthropic 聯合聲明，將自家系統的後量子加密遷移提前到 2027 年上半年；另外司法部長 Blanche 表示沒有證據顯示 Nvidia 或黃仁勳犯罪，但出口調查仍在進行。產業面有 YouTube 對純 AI 音樂停止分潤、Apple AI 代理 App Store 傳聞，以及 vibe coding 新創 Anything 關閉服務。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "OpenAI 與 Anthropic：把自家系統的後量子加密遷移提前到 2027 上半年",
+      "summary": "CNBC 報導，OpenAI 與 Anthropic 週六聯合聲明，表示正「積極提前」自家系統升級到先進加密標準的時程，從原本數年後提前到 2027 年上半年，關鍵系統更早完成。兩家公司的研究人員在測試未發表模型時，各自發現部分保護網際網路的加密存在弱點，但強調不構成對大眾的立即威脅。",
+      "points": [
+        "兩家公司已將發現通報美國政府並持續合作；限制這些發現的存取、加強最強模型的安全，也不公開方法與確切發現時間",
+        "聲明說這些弱點與 Anthropic 近期的格狀（lattice）密碼研究無關；新的後量子標準（NIST PQC）建立在不同的數學原理上",
+        "CNBC 指出，AI 能破解加密的疑慮已讓比特幣價格重挫"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108125174-1743618895320-OpenAI_Anth.jpg?v=1770839647&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+      },
+      "published": "2026-12-06T10:24:14Z"
+    },
+    {
+      "tag": "政策",
+      "title": "司法部長 Blanche：沒有證據顯示黃仁勳或 Nvidia 犯罪，但晶片出口調查持續",
+      "summary": "CNBC 報導，美國司法部長 Todd Blanche 週日在 CBS《Face the Nation》表示，Nvidia 與執行長黃仁勳目前沒有違反美國法律的證據，但聯邦執法單位仍在調查受管制的搭載 Nvidia 晶片伺服器是否被轉運到中國。他說若發現任何人犯罪，無論是執行長或其他人都會被起訴。",
+      "points": [
+        "Blanche 在 ABC《This Week》表示司法部有「多項調查」涉及可能違反出口管制的各類公司，Nvidia 正在配合",
+        "Nvidia 週一宣布新設首席合規長，並在週五揭露正重新評估在台灣的受管制產品出貨是否合規",
+        "Blanche 說不知道 Alice Huang 是否為中國情報人員，「不應預設她是間諜」；CIA 局長 Ratcliffe 週六則說 CIA 已辨識出國安疑慮並讓決策者知悉，但沒有說她被認定是間諜"
+      ],
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+      },
+      "published": "2026-12-06T20:12:30Z"
+    },
+    {
+      "tag": "產業",
+      "title": "YouTube 對純 AI 生成音樂停止分潤，並推出歌聲相似度偵測工具",
+      "summary": "The Verge 報導，YouTube 將在各平台對完全由 AI 生成的音樂停止分潤（demonetize），並推出新的相似度偵測工具，讓藝術家可標記冒用其歌聲的 AI 仿冒品。此前 Tidal 與 Deezer 已把多數純 AI 音樂移出版稅池。",
+      "points": [
+        "YouTube 原本就有影片的相似度偵測，現在擴及歌聲",
+        "環球音樂（UMG）數位長 Michael Nash 在 YouTube 部落格文章中稱，將純 AI 曲目排除在訂閱收益分配之外是「非常有意義的一步」"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "imageCredit": "The Verge（Shutterstock）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+      },
+      "published": "2026-12-06T16:21:15Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Gurman：Apple 可能為 AI 代理打造「App Store」，讓 Siri 串接內建代理的 App",
+      "summary": "The Verge 引述 Bloomberg 的 Mark Gurman 報導：Apple 正加速把 Siri 變成完整的代理式 AI 聊天機器人並串接第三方服務。外界原本猜測第三方擴充會在 App Store 有專區，但 Gurman 指出 Apple 可能更進一步，讓 App 與自帶的 AI 代理打包，供 Siri 串接。這屬於媒體報導，並非 Apple 官方宣布。",
+      "points": [
+        "這做法能讓 Apple 在不放棄 App Store 模式下更新 AI 時代的產品",
+        "Gurman 認為這可能仍不足以幫 Apple 追上對手，稱之為「舊式的軟體做法」；他以 HomeView 為例，認為若圍繞 AI 代理設計會有趣得多"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+      "imageCredit": "The Verge（David Imel）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      },
+      "published": "2026-12-06T19:11:59Z"
+    },
+    {
+      "tag": "市場",
+      "title": "Vibe coding 新創 Anything 在 1 億美元估值一年後關閉 AI App 建構器",
+      "summary": "TechCrunch 報導，舊金山的 vibe coding 新創 Anything 週末以電子郵件通知用戶，將關閉其 AI App 建構器，距離它以 1 億美元估值募資僅略多於一年。公司說「不會再是 AI App 建構器」，但沒有說明原因與下一步。",
+      "points": [
+        "時程：12 月 11 日停用編輯器；2027 年 1 月 4 日停止託管、App 下線；3 月 4 日前可匯出或遷移，之後程式碼與資料庫等將永久刪除；公司建議用戶改用 Replit",
+        "去年募得 1,100 萬美元，投資人包括 Footwork、Uncork Capital、Bessemer Venture Partners 與 M13；今年稍早其 App 曾兩度被 Apple 從 App Store 下架",
+        "8 月推出的 AI 代理平台 Skydive 也宣布將於 1 月 4 日結束；共同創辦人與投資人未回應置評"
+      ],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      },
+      "published": "2026-12-06T21:42:00Z"
+    },
+    {
+      "tag": "研究",
+      "title": "Pangram 執行長：不要假裝 AI 偵測器「萬無一失」",
+      "summary": "TechCrunch 報導，AI 文字偵測公司 Pangram 的執行長 Max Spero 在 X 上表示，Pangram 對完全人類撰寫的文字有高度把握會判為 100% 人類，但對純 AI 文字不一定給 100% AI，對「混合文字」（AI 初稿經人工修改）仍有很大進步空間，這是目前最大的重點。",
+      "points": [
+        "導火線：程式設計師 Eric S. Raymond 稱 Pangram 是「騙局」；LessWrong 用 Pangram 檢查他的文章，認為「部分」可能由 AI 撰寫，Raymond 否認",
+        "Pangram 日前宣布由 Andreessen Horowitz 領投的 5,000 萬美元募資（Bloomberg 12 月 3 日報導）",
+        "文學界近來有多起 AI 爭議，Pangram 也曾把 Caine Prize 得主的作品幾乎整篇判為 AI，後經評審團審查證明其清白"
+      ],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+      },
+      "published": "2026-12-06T16:32:00Z"
+    }
+  ]
+}
