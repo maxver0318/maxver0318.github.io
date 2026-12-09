@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-10",
+  "coverage": "美國時間 2026/12/09（週三）",
+  "title": "Nvidia 補交 10-Q 揭露多機關調查、Megaspeed 轉運案起訴；Google 推出 Gemini agent 與 Minis",
+  "intro": "本期整理 9 則。Nvidia 週三補交延遲的季報，揭露 SEC、司法部與商務部同時調查，同日司法部公布的 Megaspeed 相關轉運案也持續延燒。產品面，Google 全球推出 Gemini agent 與 Minis，OpenAI 則宣布 ChatGPT 的有害互動介入機制；Broadcom 財報顯示 AI 晶片營收年增 245%。",
+  "items": [
+    {
+      "tag": "市場",
+      "title": "Nvidia 補交延遲的 10-Q：SEC、司法部與商務部都在調查，黃仁勳領 1 美元薪水",
+      "summary": "CNBC 報導，Nvidia 週三補交週五延遲的季報 10-Q，並揭露正受到 SEC、司法部與商務部調查，範圍涵蓋客戶關係、出口管制合規，以及執行長黃仁勳的關係與行為。8-K 另載明，黃仁勳復職後將領 1 美元薪水。",
+      "points": [
+        "「與 Megaspeed 相關事項」及董事會決策也在司法部、商務部的調查範圍內；SEC 與多個州政府機關同樣在調查",
+        "四名資深主管（含財務長 Colette Kress、法務長 Tim Teter）各獲 1,500 萬美元股權獎勵",
+        "Nvidia 表示正檢視台灣的最強晶片出貨，若有違反出口管制規定會主動通報，並認為潛在罰款具重大性",
+        "Nvidia 股價自 10 月高點下跌 44%，盤後上漲約 1%"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108564935-1796858112778-108564935-1796413863981-gettyimages-2307483550-nvidia_banking_TW_061_120326.jpeg?v=1796858131&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+      },
+      "published": "2026-12-09T21:42:59Z"
+    },
+    {
+      "tag": "政策",
+      "title": "司法部起訴三人涉轉運含 Nvidia 技術的伺服器至中國；NYT：Megaspeed 高層曾與中國情報機構接觸",
+      "summary": "CNBC 報導，司法部週二公布起訴三名被告，指控他們共謀把含 Nvidia 技術的高效能伺服器轉運到中國。其中中國籍的邵姓被告被指代表新加坡公司 Megaspeed 籌資採購並協調出貨；Megaspeed 否認邵某是員工，也從未授權他代表公司。",
+      "points": [
+        "起訴書指 Megaspeed 於 2025 年 2 月被美國伺服器廠商列入合規暫停名單、同年 6 月被列入 Nvidia 禁售名單",
+        "《紐約時報》報導，多名 Megaspeed 高層曾與中國國家安全部接觸（援引美國官員所知的情報報告）",
+        "Megaspeed 表示將進行內部調查並配合美國政府；新加坡內政部對美方起訴不予評論"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108566651-1796757570537-gettyimages-2308118980-TSCHNEIDER_76366_Megaspeed_International_P9127350.jpeg?v=1796757591&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+      },
+      "published": "2026-12-09T03:29:16Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Google 全球推出 Gemini agent 與「Minis」：把 AI 當同事派工",
+      "summary": "Google 週三開始全球分階段推出工作用 AI 代理 Gemini agent，可在雲端執行任務，並取用 Workspace 的信件、文件與行事曆，也能連到 Slack 等服務。同時發表可建立專用代理的「Minis」，團隊版 Mini 擁有自己的 Workspace 帳號，可在 Chat 被標註或在 Docs 留言中提出修改。",
+      "points": [
+        "Gemini agent 針對新模型 Gemini 4 Neon 打造，也支援 Claude Opus 5.5 與 Sonnet 5.5；OpenAI 模型下週開放預覽",
+        "Minis 先以團隊版預覽上線，個人版與跨 Chat、Docs、信件的多人協作將在未來幾週推出",
+        "CNBC 指出，Google 想在 AI 代理市場追上微軟 Copilot Cowork 與 Anthropic Claude Cowork；Minis 不另計付費席位"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108566851-1796772507061-28390___WS___Events___GeminiWork_-__Sobi_1_Sizzle___Thumbnai_2436x1200_Option_3.png?v=1796837733&w=1920&h=1080",
+      "imageCredit": "CNBC（Google 提供）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+      },
+      "related": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        }
+      ],
+      "published": "2026-12-09T14:30:02Z"
+    },
+    {
+      "tag": "市場",
+      "title": "Broadcom 財報優於預期：AI 晶片營收年增 245%，2027 會計年度 AI 營收預期上調至 1,250 億美元",
+      "summary": "Broadcom 公布會計年度第四季財報，營收年增 97%，淨利近乎翻倍至 157 億美元（每股 3.22 美元），財測也高於市場預期，盤後股價上漲約 4%。AI 晶片銷售額年增 245%、達 223 億美元。",
+      "points": [
+        "預期第一季營收年增 100% 至 387 億美元（LSEG 平均預期 372 億），其中 AI 晶片營收約 260 億美元",
+        "執行長陳福陽表示，2027 會計年度 AI 營收預期由 1,150 億美元上調至 1,250 億美元",
+        "董事會授權最高 200 億美元庫藏股，期限至 2027 年底",
+        "Anthropic 與 OpenAI 都是 Broadcom 的大客戶；但華爾街對 AI 基建交易轉趨保守，Broadcom 股價自 6 月高點已跌逾三分之一"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      },
+      "published": "2026-12-09T17:10:11Z"
+    },
+    {
+      "tag": "產品",
+      "title": "OpenAI 宣布 ChatGPT 新增介入機制，更快中斷「可能有害的互動」",
+      "summary": "OpenAI 週三宣布，ChatGPT 將加入自動警告、結束對話與限制帳號存取等介入措施，以更快中斷潛在有害的互動。這項措施與暴力防治技術公司 Moonshot 合作開發，OpenAI 說仍在評估成效並會持續調整。",
+      "points": [
+        "公布時間在法院文件指出 ChatGPT 曾對卑詩省 Tumbler Ridge 槍擊案兇手產生多段暴力情境的隔天；受害者家屬已提告 OpenAI，OpenAI 已申請駁回",
+        "OpenAI 在部落格表示，沒有單一技術能可靠預測誰會傷人或防止每一起暴力事件"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108554212-1795015099350-gettyimages-2305717997-6k4a2900_7io3qdr0.jpeg?v=1796851594&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+      },
+      "published": "2026-12-09T20:03:32Z"
+    },
+    {
+      "tag": "研究",
+      "title": "Google 量子團隊報告：13 台聯網量子電腦理論上可在約 21 秒內破解比特幣私鑰，比特幣反彈破 5 萬美元",
+      "summary": "Google Quantum AI 與瑞典 KTH 皇家理工學院研究人員週二晚間發表報告，估算最多 13 台聯網的量子機器即可把破解單一 secp256k1 私鑰的時間縮短到約 21 秒，但所需技術尚未問世。CNBC 報導市場解讀為緩和了量子風險疑慮，比特幣上漲 6.5%、站上 5 萬美元。",
+      "points": [
+        "Bitcoin Security Consortium 表示這只是理論資源估算，沒有新機器或實驗，「對今日的比特幣沒有改變」",
+        "Coinbase 股價漲 9%、Strategy 漲 8%；Grayscale 估計約三分之一流通中的比特幣面臨潛在量子攻擊風險",
+        "背景是上週政府與數家 AI 公司呼籲加速後量子密碼遷移"
+      ],
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+      },
+      "related": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+        }
+      ],
+      "published": "2026-12-09T16:34:47Z"
+    },
+    {
+      "tag": "政策",
+      "title": "英國 CMA 調查 Meta 擋下第三方 AI 代理進入 WhatsApp，擬採取暫時性措施",
+      "summary": "Engadget 報導，英國競爭與市場管理局（CMA）對 Meta 展開調查，懷疑它阻止用戶透過 WhatsApp 使用第三方 AI 代理而違反競爭法。CMA 表示「傾向」祭出暫時性措施，要求 Meta 在調查結束前恢復先前條件，讓競爭代理繼續使用 WhatsApp。",
+      "points": [
+        "CMA 指 Meta 在 11 月於英國把自家代理 Muse 帶進 WhatsApp，同時採取措施反轉並禁止部分競爭代理存取",
+        "CMA 執行長 Sarah Cardell 說擔心 Meta 阻礙消費者在關鍵時刻接觸競爭 AI 代理",
+        "歐盟執委會今年 6 月已下令 Meta 在調查期間免費開放 WhatsApp 給第三方 AI 聊天機器人"
+      ],
+      "image": "https://www.engadget.com/img/gallery/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/l-intro-1796850456.jpg",
+      "imageCredit": "Engadget（miss.cabul／Shutterstock）",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
+      },
+      "published": "2026-12-09T21:08:46Z"
+    },
+    {
+      "tag": "政策",
+      "title": "白宮召開 AI 與關鍵基礎設施安全圓桌：Dimon、Solomon 等企業高層出席",
+      "summary": "CNBC 引述政府官員報導，白宮週三召開 AI 與關鍵基礎設施安全圓桌會議，由總統川普的 Super Intelligence Task Force 召集，國家情報總監 Jay Clayton 與人事管理局局長 Scott Kupor 共同主持，副總統 Vance 預計出席。目的是深化政府與民間基礎設施業者的協調。",
+      "points": [
+        "出席名單包括摩根大通 CEO Jamie Dimon、高盛 CEO David Solomon、IBM CEO Arvind Krishna、聯邦快遞 CEO Raj Subramaniam 等",
+        "官員說會議已規劃數週；分析師預期不太可能產出硬性規定，但威脅情資共享與加速加密升級可能是重點"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108334926-1784066470289-Solomon_Dimon2.jpg?v=1784066486&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+      },
+      "published": "2026-12-09T06:03:11Z"
+    },
+    {
+      "tag": "生活",
+      "title": "Pew 民調：美國人對 AI 的看法比 2024 年更負面",
+      "summary": "Engadget 報導，Pew Research Center 對逾 5,000 名成年人的調查顯示，與 2024 年相比，美國人對 AI 的負面看法全面上升，在各個調查面向都沒有變得更樂觀，年輕成年人的轉變尤其明顯。",
+      "points": [
+        "認為 AI 對環境有負面影響者由 25% 升至 52%；對教育有負面影響者由 34% 升至 51%",
+        "超過一半的人認為 AI 在未來 20 年會對娛樂產業造成嚴重傷害",
+        "對醫療照護的負面看法也增加 6 個百分點"
+      ],
+      "image": "https://www.engadget.com/img/gallery/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/l-intro-1796843056.jpg",
+      "imageCredit": "Engadget（Unsplash／Igor Omilaev）",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/"
+      },
+      "published": "2026-12-09T19:07:34Z"
+    }
+  ]
+}
