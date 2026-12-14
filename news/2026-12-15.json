@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-15",
+  "coverage": "美國時間 2026/12/14（週一）",
+  "title": "Google 改版 Gemini agent、OpenAI 推出語音操控電腦的 Skydive；Anthropic 解禁前股價下跌",
+  "intro": "本期整理 5 則（可確認的白名單媒體原文較少，故不足 6 則）。美國週一，Google 與 OpenAI 同日推出 agent 新功能：Gemini 能替人打電話與購物，OpenAI 的 Skydive 則讓人用說話操控電腦。市場面，Anthropic 在週二解禁前股價下跌，摩根大通主管則預期 AI 基礎設施支出明年可能觸頂。",
+  "items": [
+    {
+      "tag": "產品",
+      "title": "Google 第三度改版 Gemini agent：能打電話、購物、監控價格，免費在美加澳韓推出",
+      "summary": "Google 週一發表重新設計的 Gemini agent，可替使用者打電話、網購、監控價格、登入網站，並主動整理信件與行事曆資訊。新版先在美國、加拿大、澳洲與南韓免費推出，預計明年初擴及更多國家。這是 Google 七個月內第三次改版消費者 agent，鎖定 Meta 的 Muse 與 OpenAI。",
+      "points": [
+        "功能整併為 Gemini 內獨立的 Agent 分頁，採單一持續對話，取消原本區分「問問題」與「派任務」的切換",
+        "使用者可替 agent 設定預算，授權在額度內代為購買；Google 與金融機構、支付網路合作開發交易專用的付款代碼",
+        "付款與打電話給商家功能上線時僅限美國；Google 副總裁 Josh Woodward 表示購買糾紛目前主要由消費者與商家處理",
+        "CNBC 報導，Meta 股價週一下跌近 4%，Alphabet 小幅上漲"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108570300-1797268436944-gettyimages-2303773156-vcg111679697332.jpeg?v=1797268495&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+      },
+      "related": [
+        {
+          "name": "CNBC（盤面報導）",
+          "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html"
+        }
+      ],
+      "published": "2026-12-14T17:00:01Z"
+    },
+    {
+      "tag": "產品",
+      "title": "OpenAI 推出 Skydive：用說話就能操控電腦，速度比現有電腦操作快 10 倍以上",
+      "summary": "OpenAI 週一發表名為 Skydive 的新介面，使用者可用語音操作電腦；它能看到螢幕內容，並在不同應用程式間點擊、打字與導覽。OpenAI 在部落格表示，速度比既有的電腦操作能力快 10 倍以上，且使用者可即時給予回饋。",
+      "points": [
+        "現場展示中，Skydive 直接在螢幕上繪圖與打字、玩小遊戲 2048、撰寫電子郵件並在另一個網站製作圖像",
+        "OpenAI 強調它可讓身障者更容易使用電腦，並播放兩位肌肉萎縮症倡議者用它剪輯影片的影片",
+        "週一起透過 Mac 版 ChatGPT 桌面應用程式推出，先開放 Business Premium 用戶，以及歐洲經濟區、英國、瑞士以外的 Pro 訂閱者",
+        "CNBC 指出，OpenAI 正趕在 2027 年預期的 IPO 前，以進階功能追趕上月完成創紀錄 IPO 的 Anthropic"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108369620-1790703036232-gettyimages-2297209357-20090101260929-99-803103.jpeg?v=1792535657&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+      },
+      "published": "2026-12-14T19:34:39Z"
+    },
+    {
+      "tag": "市場",
+      "title": "Anthropic 股價在解禁前下跌 3.6%，週二起逾 3 億股可出售",
+      "summary": "CNBC 報導，Claude 母公司 Anthropic 股價週一在 IPO 後鎖定期屆滿前下跌 3.6%，前一週也跌逾 3%。從週二開始，超過 3 億股 Anthropic 股票將可出售。",
+      "points": [
+        "CNBC 另一則市場報導指出，數家銀行週一開始對 Anthropic 展開研究報導並持看多觀點，股價一度上漲約 1%",
+        "同一報導說，Nscale 暫停與 Anthropic 相關的資料中心建設，加上通膨與升息疑慮，讓 AI 板塊拖累全球股市"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108172985-1752696372515-gettyimages-1715481408-jr027880_gglxf9v0.jpeg?v=1797269525&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html"
+      },
+      "related": [
+        {
+          "name": "CNBC（大盤報導）",
+          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+        }
+      ],
+      "published": "2026-12-14T12:24:41Z"
+    },
+    {
+      "tag": "市場",
+      "title": "摩根大通併購主管：AI 基礎設施支出明年可能達到天花板",
+      "summary": "摩根大通全球併購主管 Charlie Bouckaert 告訴 CNBC，支撐美國經濟成長與股市的 AI 基礎設施支出，最快明年就可能觸頂。五大超大規模雲端業者（微軟、Google、亞馬遜、Meta、甲骨文）今年資本支出預計達 7,800 億美元。",
+      "points": [
+        "他認為 2027 年支出可能因承諾與實際付款的時間差而續增，但資本市場的限制會讓成長有限，之後可能持平三到四年",
+        "CNBC 指出，Nscale 上週宣布暫停為 Anthropic 興建的西維吉尼亞旗艦資料中心並取消一項收購，引發 AI 類股拋售",
+        "他拿網路泡沫作比較，但認為這一輪 AI 市場集中於少數巨頭，更可能存活，並認為 AI 週期可達 25 年或更久"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108569365-1797009408621-Charlie_Bouckaert_Headshot_Square.png?v=1797266414&w=1920&h=1080",
+      "imageCredit": "CNBC（摩根大通提供）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
+      },
+      "published": "2026-12-14T14:15:01Z"
+    },
+    {
+      "tag": "生活",
+      "title": "Apple 延後 Apple Watch 的 Siri Recap 與 Live Rewind 聆聽功能",
+      "summary": "Apple 週一表示，原定隨新版軟體釋出的 Siri Recap 與 Live Rewind 將延後公開發布，以「持續改進並回應客戶與社群回饋」。兩項功能會用手錶麥克風整理一天對話的摘要，或產生前 15 秒的對話逐字稿，引發隱私團體關切。",
+      "points": [
+        "兩項功能於 9 月隨 iPhone 18 與 Apple Watch Series 12 發表，Apple 說明採裝置端 AI 處理且不錄音、不儲存音訊",
+        "Apple 發言人表示，功能仍會留在開發者與公開測試版，期待盡快提供給更多用戶"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108360783-1788982536486-gettyimages-2293832143-train0827.jpeg?v=1788982572&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+      }
+    }
+  ]
+}
