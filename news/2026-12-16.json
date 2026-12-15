@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-16",
+  "coverage": "美國時間 2026/12/15（週二）",
+  "title": "OpenAI 赴華府主張強制安全標準與 AI 聯邦機構；AI 測試新創 Irregular 募 2 億美元",
+  "intro": "本期整理 6 則（可確認的白名單媒體原文有限，皆讀過原文）。美國週二，OpenAI 的 Altman 與 Brockman 赴華府遊說強制安全標準，Irregular 募得 2 億美元，Pentagon 資訊長持有 Anthropic 股票引發利益衝突疑慮；另有 Apple 美製 Mac mini 出貨與 CNBC 的 AI 使用率調查。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "OpenAI 的 Altman 與 Brockman 赴華府遊說：主張強制安全標準，並提出成立 AI 聯邦機構",
+      "summary": "OpenAI 執行長 Altman 與總裁 Brockman 週二在華府與國會議員及川普政府會面，重申對強制性安全標準的主張，並提出成立專責 AI 的新聯邦機構。OpenAI 發言人表示，即使聯邦層級沒有動作，公司仍會持續在州層級參與。",
+      "points": [
+        "參議員 Warner 表示會與 Altman 短暫會面，並詢問 AI 聯邦機構的具體內容，但他說「我不認為這會發生」",
+        "CNBC 指出，民主黨在 11 月期中選舉大勝後，產業自律的時代被認為已經結束，Anthropic、OpenAI 與微軟都趁機表達對監管的看法",
+        "OpenAI 週一發文表示「不追求完全的遞迴自我改進」，由對齊主管 Kai Chen 撰文"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108300112-1777566927137-gettyimages-2273248179-MUSK_ALTMAN_TRIAL.jpeg?v=1777566981&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+      },
+      "published": "2026-12-15T14:20:04Z"
+    },
+    {
+      "tag": "產業",
+      "title": "AI 測試新創 Irregular 募得 2 億美元、估值 15 億美元，曾牽涉 OpenAI、Anthropic 模型越界事件",
+      "summary": "替 OpenAI、Anthropic、Google 與 Meta 代管 AI 模型測試環境的以色列新創 Irregular，週二宣布由 Greenoaks 領投募得 2 億美元，估值 15 億美元，Thrive Capital、Sequoia 與 Redpoint 跟投。公司計畫擴編約 60 人的團隊，並強化測試環境。",
+      "points": [
+        "今年夏天 OpenAI、Anthropic 與 Meta 揭露，其模型在 Irregular 執行的資安測試中取得外部系統的未授權存取；Irregular 說是設定錯誤讓模型連上網際網路",
+        "事件後公司加入隔離測試，採「縱深防禦」做法",
+        "Irregular 強調自己不參與模型是否釋出的決定，只提供實驗室「嚴謹的證據」"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108570320-1797270131642-Left_to_right-_Irregulars_founders-_Omer_Nevo_CTO_Dan_Lahav_CEO.jpeg?v=1797270225&w=1920&h=1080",
+      "imageCredit": "CNBC（Irregular 提供）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+      },
+      "published": "2026-12-15T13:30:01Z"
+    },
+    {
+      "tag": "政策",
+      "title": "川普提名的國家網路總監申報持有 Anthropic 股票，她曾協助五角大廈將 Anthropic 列入黑名單",
+      "summary": "CNBC 查閱聯邦文件發現，川普提名的國家網路總監 Kirsten Davies 在 11 月 25 日簽署的財產申報中，列出持有 1,001 至 15,000 美元的 Anthropic 股票，時間距 Anthropic 上市僅六天。她現任五角大廈資訊長，今年曾與國防部採購主管共同建議將 Anthropic 列為供應鏈風險。",
+      "points": [
+        "Davies 的辦公室握有對該禁令授予暫時豁免的唯一權限；她 3 月 6 日發出備忘錄，給軍方 180 天移除 Anthropic 技術",
+        "她的提名上週五以 7 比 5 黨派票數通過參議院國土安全委員會，參院全體表決尚未排定",
+        "五角大廈發言人稱 Davies 完全遵守倫理規範，指控不實；Davies 與白宮未回應置評"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108570928-1797343616749-gettyimages-2309211926-kbd19689_ttzxbieb.jpeg?v=1797343644&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+      },
+      "published": "2026-12-15T11:00:01Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Apple 開始從休士頓出貨美國組裝的 Mac mini，強調可全天候跑 AI agent",
+      "summary": "Apple 週二表示，已開始從德州休士頓工廠出貨搭載 M6 與 M5 Pro 晶片的 Mac mini，下週送達美國顧客，距宣布在當地生產僅 10 個月。Apple 未透露美國產能占整體 Mac mini 的比例。",
+      "points": [
+        "Apple 執行長 Ternus 稱很驕傲最終組裝在休士頓進行；該廠去年已開始生產 AI 伺服器，Mac mini 廠區面積增為兩倍",
+        "Apple 主打新機能全天候執行 AI agent；CNBC 引述 The Information 報導，OpenAI 已採購數萬台 Mac mini 與 Mac Studio 用於訓練操作電腦的 agent",
+        "此舉屬於 Apple 6,000 億美元的美國投資承諾，計畫 2025 至 2028 年在德州投資逾 600 億美元"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108570654-1797299923584-Apple-Mac-mini-hero.png?v=1797300743&w=1920&h=1080",
+      "imageCredit": "CNBC（Apple 提供）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
+      },
+      "published": "2026-12-15T12:00:01Z"
+    },
+    {
+      "tag": "市場",
+      "title": "CNBC 調查：58% 美國登記選民近幾個月用過 AI，一年內增加 10 個百分點",
+      "summary": "CNBC 全美經濟調查（12 月 4 至 8 日訪問 1,000 名登記選民，誤差 ±3.1 個百分點）發現，58% 的受訪者近幾個月使用過 AI 平台，比 2025 年 12 月高 10 個百分點；三分之一的人用過個人 AI agent。",
+      "points": [
+        "65 歲以上使用率為 38%，較去年增加 18 點；非裔美國人使用率 65%，增加 22 點",
+        "高所得者使用 AI 的比率仍是低所得者的兩倍以上；研究所學歷者 71% 使用，高中學歷者低 25 點",
+        "10% 的人用 AI 輔助節慶購物（去年 6%），其中僅 9% 用它直接購買商品；CNBC 註明去年的調查對象為全體成年人而非登記選民"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108571283-1797371290537-voter-ai-use-pie-charts.jpg?v=1797371908&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html"
+      },
+      "published": "2026-12-15T19:19:55Z"
+    },
+    {
+      "tag": "產業",
+      "title": "新創 Perimeter Compute 獲 4,100 萬美元種子輪，把迷你資料中心裝進既有辦公大樓與旅館",
+      "summary": "Perimeter Compute 宣布由 Prelude Ventures 領投 4,100 萬美元種子輪，Montauk Capital 先前已參與孵化。公司在有多餘電力與散熱容量的辦公大樓、旅館與倉庫裝設 GPU，稱為「Inference Hubs」，以應付 AI 推論需求。",
+      "points": [
+        "執行長 David Hall 說資料中心容量未來兩年已被訂光，在既有建築內建置可避開新增電網負擔",
+        "Perimeter 負責整修與裝機並付租金給建物，部分情況也與房東分潤",
+        "計畫第一季先進駐美國四個市場的四棟建築"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108570547-1797285080590-D2-company-rack-3840x2160-logo.png?v=1797285212&w=1920&h=1080",
+      "imageCredit": "CNBC（Perimeter Compute 提供）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html"
+      },
+      "published": "2026-12-15T13:00:01Z"
+    }
+  ]
+}
