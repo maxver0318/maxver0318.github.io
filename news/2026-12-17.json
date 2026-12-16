@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-17",
+  "coverage": "美國時間 2026/12/16（週三）",
+  "title": "Google 推出資安模型 Gemini Titanium；四州起訴多家 AI 公司，Jeffries 公布 AI 權利法案",
+  "intro": "本期整理 6 則（Reuters、The Verge、TechCrunch 等多家來源當日擋下讀取，因此皆為已讀過原文的 CNBC 報導）。美國週三，Google 推出僅限夥伴使用的資安模型 Gemini Titanium，四州檢察長起訴多家 AI 公司，民主黨公布 AI 權利法案；另有 Apple 的 Siri 用量上限、Lutnick 作證前哨戰與司法部遭駭事件。",
+  "items": [
+    {
+      "tag": "研究",
+      "title": "Google 推出網路資安專用模型 Gemini Titanium，不開放一般使用、僅限少數夥伴",
+      "summary": "Alphabet 週三推出最先進的資安 AI 模型 Gemini Titanium，用來找出軟體漏洞、測試能否被利用並撰寫修補程式，並透過收購價 320 億美元的 Wiz 把技術帶給客戶。Google DeepMind 主管告訴 CNBC，這個模型不會全面開放。",
+      "points": [
+        "直接使用權限僅限少數夥伴，透過新的、審核更嚴格的 Fairwind Beacon 層級；一般企業則透過 Wiz 的 Red Agent（目前為私人預覽）等產品間接使用；Google 未公布價格",
+        "Google 表示，Wiz 先前用 Gemini 4 Neon 掃描某個關鍵程式碼庫超過 400 小時直到找不到新漏洞，Titanium 在同一份程式碼 10 小時內又找出更多漏洞",
+        "五位外部資安研究員在 48 小時測試中用它找出超過 100 個先前未知的嚴重漏洞，已通報或正在通報；Chainguard 執行長 Dan Lorenc 說「壞消息是我們現在有更多漏洞要修」"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108369828-1790713419578-gettyimages-2297250675-AFP_C9Q83W9.jpeg?v=1793017658&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+      },
+      "published": "2026-12-16T16:00:01Z"
+    },
+    {
+      "tag": "政策",
+      "title": "四州檢察長聯手起訴 Anthropic、OpenAI、Meta、SpaceX、Google 等，要求獨立安全監督",
+      "summary": "羅德島、肯塔基、新墨西哥與新罕布夏四州的檢察長週三在羅德島聯邦地方法院提告，指控多家美中 AI 公司在未妥善處理既有安全問題下競相打造更先進的模型。他們要求法院強制獨立安全監督、宣告公司須為模型造成的傷害負責，並保護吹哨者。",
+      "points": [
+        "被告包括 Anthropic、OpenAI、Meta、SpaceX、Google 與其母公司 Alphabet，以及阿里巴巴、DeepSeek、Moonshot AI 與 Z.ai",
+        "檢察長同時聲請初步禁制令，要求在公司證明系統「適當安全」前，禁止美國業者訓練或發布最先進模型",
+        "Anthropic 發言人表示不同意訴訟內容，但支持強而有力的政府監督"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+      },
+      "published": "2026-12-16T12:25:32Z"
+    },
+    {
+      "tag": "政策",
+      "title": "Jeffries 公布民主黨「AI 權利法案」，勾勒下屆國會的 AI 監管方向",
+      "summary": "準眾議院議長 Jeffries 週三發表「AI 權利法案」，是迄今最完整說明民主黨在下屆國會將如何管制 AI 的框架。民主黨在 11 月期中選舉於眾議院與參議院取得多數後，已表示會優先處理 AI 監管。",
+      "points": [
+        "框架由 Jeffries 在 2025 年成立的眾議院民主黨 AI 與創新經濟委員會擬定",
+        "支柱包括 AI 安全、資料中心規範、資安強化與勞工保護",
+        "文件列出的是廣泛的優先事項，並未明確背書任何具體法案"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108554433-17950251292026-11-18t173113z_1495664332_rc2gqoaucb06_rtrmadp_0_usa-congress-democrats.jpeg?v=1795026680&w=1920&h=1080",
+      "imageCredit": "CNBC（Reuters）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+      },
+      "published": "2026-12-16T17:30:02Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Apple 對 Siri AI 設每日用量上限，免費額度據 CNBC 測試降到 20 次",
+      "summary": "隨 iOS 27.3 推出的新版 Siri 能力擴充，同時每台 iPhone、iPad、Mac 與 Apple Watch 也有了每日 AI 請求額度；用完後進階 Siri 請求會暫停到午夜左右重置，除非升級到符合資格的 iCloud+ 方案。",
+      "points": [
+        "依據蘋果的更新說明，Siri 現在能在單次請求找出最多 1,000 封郵件、訊息、照片與檔案並搬移、標記或分享，也能回答健康與運動問題、整理收件匣",
+        "Apple 不推出獨立 AI 訂閱，而是用 AI 提升 iCloud+ 價值；服務業務占上一季營收 28%，成長率從 6 月季的 12% 放緩到 9 月季的 10%，預期 12 月季為 8% 至 9%",
+        "Podcast 主持人 Rocchiccioli 抱怨 Apple 對上限不夠透明"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/107426903-1718053181576-gettyimages-2156422057-AA_10062024_1723024.jpeg?v=1764627645&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html"
+      },
+      "published": "2026-12-16T13:00:01Z"
+    },
+    {
+      "tag": "政策",
+      "title": "Lutnick 週四赴參院作證前先在 X 上反擊，Nvidia 晶片出口管制成焦點",
+      "summary": "商務部長 Lutnick 將於週四上午 9 點（美東）在參議院銀行委員會就政府處理出口管制與 Nvidia 晶片的做法作證，並在作證前連發貼文為自己辯護，堅稱商務部對出口管制比拜登政府更嚴格。",
+      "points": [
+        "Lutnick 12 月已在 X 發 16 則貼文，11 月為 5 則、10 月僅 2 則",
+        "CNBC 與 MS NOW 週二晚間報導，Nvidia 執行長黃仁勳在眾議院情報委員會閉門作證時承認另有與外國人士的性關係；他兩週前在同一個參院委員會作證時，已承認與一名被報導涉嫌為中國間諜的外國科技主管有染",
+        "參議員 Warren 預期 Lutnick 也將面臨類似的嚴格質詢"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108572302-1797440850078-gettyimages-2309264571-aw1a3113_4icxelqk.jpeg?v=1797450034&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
+      },
+      "published": "2026-12-16T20:42:53Z"
+    },
+    {
+      "tag": "政策",
+      "title": "美國司法部緊急通報系統遭駭，屬 AI 驅動駭客浪潮、微軟 IIS 漏洞的一環",
+      "summary": "司法部發言人證實，一個正在汰換的舊系統遭入侵並已下線，調查中。據知情人士，被駭的是聯邦危機通訊系統，用來對人員發送緊急警報。",
+      "points": [
+        "入侵發生在過去一週，源於 12 月 9 日揭露的微軟 Internet Information Services 軟體弱點",
+        "路透社週一報導約 80 個政府機關受害，包括 NASA、能源部與專利商標局",
+        "以色列資安公司 Gambit Security 表示，駭客竊取了電話號碼與簡訊內容；FBI 未回應置評請求"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108550519-17945172422026-11-12t205340z_1943274483_rc2kmoapsktf_rtrmadp_0_usa-justice-fentanyl.jpeg?v=1796579812&w=1920&h=1080",
+      "imageCredit": "CNBC（Reuters）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html"
+      },
+      "published": "2026-12-16T21:58:51Z"
+    }
+  ]
+}
