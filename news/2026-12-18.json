@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-18",
+  "coverage": "美國時間 2026/12/17（週四）",
+  "title": "Micron 財測亮眼但盤後股價下跌；Lutnick 作證互推責任，Anthropic 推出語音 quick write",
+  "intro": "本期整理 6 則（Reuters、The Verge、TechCrunch 等多家來源當日擋下讀取或搜尋，因此皆為已讀過原文的 CNBC 報導）。美國週四，Micron 公布財報、財測優於預期，Lutnick 就 Nvidia 晶片流入中國在參議院作證；另有 Anthropic 語音新功能、OpenAI 為 IPO 招募散戶投資人關係人員、JPMorgan 的財富管理 AI 代理人，以及資料中心融資成本上升。",
+  "items": [
+    {
+      "tag": "晶片",
+      "title": "Micron 財報與財測雙雙優於預期，淨利暴增至 472 億美元，盤後股價卻下跌逾 5%",
+      "summary": "Micron 公布的財報營收與獲利均高於預期，AI 熱潮持續推升記憶體晶片需求。公司預估下一季營收約 680 億美元，高於分析師預期的 676.4 億美元，但股價在盤後交易下跌逾 5%。",
+      "points": [
+        "會計 2026 年第一季營收較去年同期的 136.4 億美元成長逾四倍，毛利率由 56% 升至 86.7%；淨利 472 億美元，去年同期為 52.4 億美元",
+        "第二季財測：營收約 680 億美元、每股盈餘 43.15 美元（LSEG 預期為 676.4 億美元、42.33 美元）；董事會同意增加 360 億美元庫藏股授權",
+        "執行長 Mehrotra 表示記憶體供給仍然吃緊，預期 2027 與 2028 年供需都將維持緊俏；資料中心業務營收 209 億美元，占總營收 33%"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+      },
+      "published": "2026-12-17T21:06:58Z"
+    },
+    {
+      "tag": "政策",
+      "title": "Lutnick 在參議院作證三小時：互推責任、稱 Megaspeed 相關人士可能很快被起訴",
+      "summary": "商務部長 Lutnick 就晶片出口管制與 Nvidia 晶片經中介流入中國一事，在參議院作證逾三小時，過程中態度強硬、防禦並多次將責任推給他人。CNBC 形容他在共和黨議員中也幾乎沒有盟友。",
+      "points": [
+        "Lutnick 把商務部未及早將 Megaspeed 列入貿易黑名單的責任歸給財政部長 Bessent 與貿易代表 Greer 所屬的「貿易團隊」，CNBC 統計他作證時提到該詞超過三十次",
+        "他在開場時表示，前 Megaspeed 主管 Alice Huang 可能很快被起訴；司法部對 CNBC 表示不評論進行中的調查",
+        "民主黨將於 1 月 3 日接掌國會，Lutnick、川普政府官員與 Nvidia 主管預期將受到更嚴格的檢視"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108573412-1797525215700-gettyimages-2309664742-AFP_E2UQ7ZF.jpeg?v=1797536049&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+      },
+      "published": "2026-12-17T21:15:30Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Anthropic 為 Claude 推出語音「quick write」，語音模式支援 50 種語言",
+      "summary": "Anthropic 週四宣布新的語音功能：beta 版「quick write」讓使用者在電腦上對幾乎任何應用程式或網站用說的輸入；語音模式也升級，可以在 Claude 製作簡報、更新試算表或撰寫文件時持續說話下指令。",
+      "points": [
+        "quick write 的用法是先點選要輸入的位置，再按住鍵盤快捷鍵開始轉錄；免費用戶及 Pro、Max、Ultra 訂閱者可用，Team 與 Enterprise 暫時沒有",
+        "語音模式支援語言由 15 種增加到 50 種",
+        "新功能發表在 OpenAI 推出以語音操控電腦的 Skydive 之後數天"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108550656-1794523778517-gettyimages-2235057491-yeh_8174_nbtnm4ab_5b1ncswd_lup7q3ar.jpeg?v=1794523864&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+      },
+      "published": "2026-12-17T18:00:01Z"
+    },
+    {
+      "tag": "市場",
+      "title": "OpenAI 徵才專職「散戶投資人關係」，為 2027 年 IPO 暖身",
+      "summary": "OpenAI 正在招募專門面向散戶投資人的投資人關係職位，從中可看出這家 AI 實驗室如何思考潛在的 IPO。新人將向投資人關係主管報告，負責打造並領導「散戶投資人參與計畫」。",
+      "points": [
+        "OpenAI 6 月已向 SEC 機密遞交招股書，市場普遍預期 2027 年上市；財務長 Friar 4 月曾對 CNBC 表示上市時「一定」會保留一部分股份給散戶",
+        "Anthropic 11 月的紀錄級 IPO 約將 15% 股份配售給散戶，上市後股價累計上漲約 22%；SpaceX 6 月登陸那斯達克，散戶配售約 20%，股價大致持平",
+        "OpenAI 未回應置評請求"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108571195-1797362571202-gettyimages-2310049516-kbd10411_ycuc7oss.jpeg?v=1797362628&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+      },
+      "published": "2026-12-17T17:08:26Z"
+    },
+    {
+      "tag": "產業",
+      "title": "JPMorgan 為近 1.1 萬名財富管理顧問推出 25 個以上專門 AI 代理人",
+      "summary": "JPMorgan Chase 正推出新的 AI 平台，讓旗下近 11,000 名財富管理顧問每人都能使用超過 25 個專門代理人，協助貸款承作、投資組合分析、信託管理與稅務策略等工作。",
+      "points": [
+        "對使用者而言只是一個工具，背後由 AI 協調器依任務決定調用哪些代理人與模型，複雜問題用前沿模型、簡單問題用較輕量版本",
+        "系統模仿頂尖銀行家拆解問題的方式，例如在利率變動等重大消息後主動提示顧問聯繫客戶；該行私人銀行與分行財富管理共有 10,893 名顧問、管理 5.01 兆美元客戶資產",
+        "負責人 Khalifa 說目標是「讓每位顧問都像我們最好的顧問一樣工作」"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/106875153-1619623289180-jpm.PNG?v=1619623342&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+      },
+      "published": "2026-12-17T14:30:01Z"
+    },
+    {
+      "tag": "市場",
+      "title": "放款機構對資料中心融資轉趨謹慎，融資成本上升、部分交易延後或縮水",
+      "summary": "隨著資料中心建設的債務負擔增加，放款機構對專案的門檻提高、要求的代價也更高。摩根士丹利估計，2026 至 2028 年約 3.8 兆美元的超大規模業者支出中，超過一半可能由信用市場融資。",
+      "points": [
+        "S&P Global Ratings 分析師表示，華爾街並非質疑 AI 需求，而是擔心企業能否產生足夠現金支撐這麼大規模的投入；但也說目前並未到交易無法進行的地步",
+        "國際清算銀行發現，AI 超大規模業者的五年期信用違約交換利差中位數在 6 月 1 日至 10 月 21 日上升 36 個基點，非 AI 科技公司僅上升 8 個基點",
+        "SpaceX 為購買 Nvidia GPU 的 440 億美元債務中，超過 250 億美元的定價高於 8%；Nscale 據報延後 IPO，Blackstone 旗下 QTS 的私募債券發行從 8 億美元縮減為 3 億美元"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108550948-1794573022571-gettyimages-2302630052-dji_20261029182210_0600_d_hkadcwbh.jpeg?v=1794573148&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html"
+      },
+      "published": "2026-12-17T06:00:01Z"
+    }
+  ]
+}
