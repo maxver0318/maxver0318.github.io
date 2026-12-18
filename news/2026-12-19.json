@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-19",
+  "coverage": "美國時間 2026/12/18（週五）",
+  "title": "Anthropic 市值首度突破 2 兆美元、將納入 Nasdaq-100；Google 推出低成本 Gemini Helium",
+  "intro": "本期僅整理 4 則（TechCrunch、Axios 等來源當日擋下程式讀取，無法確認原文的新聞不收錄，故皆為已讀過原文的 CNBC 報導）。美國週五，Anthropic 股價大漲 12%、市值首度站上 2 兆美元；Google 發表主打降低程式開發成本的 Gemini Helium；Micron 財報後股價下跌，NY Fed 總裁 Williams 則稱 AI 投資帶動的需求會推升通膨。",
+  "items": [
+    {
+      "tag": "市場",
+      "title": "Anthropic 股價週五大漲 12%，市值首度突破 2 兆美元，週一將納入 Nasdaq-100",
+      "summary": "Anthropic 週五收盤上漲 12%，市值首度超過 2 兆美元。該公司 11 月進行創紀錄的 IPO，上市初期表現不穩，但自 11 月 25 日以來只有兩個下跌日；預計週一開盤起納入 Nasdaq-100。",
+      "points": [
+        "CNBC 引述 JPMorgan 估計，納入指數將帶來約 187 億美元的 ETF 資金流入，Anthropic 約占指數權重 2.4%",
+        "Piper Sandler 週三以「增持」評等開始追蹤，目標價 170 美元；Anthropic 12 月迄今上漲 29%，自 11 月 19 日上市以來上漲 68%",
+        "員工限售解禁到期與避險基金套利操作，是市場關注的賣壓來源；不同機構估算的市值數字因是否計入限制型股票與選擇權而不同（Renaissance Capital 估納入後完全稀釋市值約 2.1 兆美元）"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108555352-1797630502350-108555352-17951019042026-11-19t145814z_563319887_rc21roaktnjs_rtrmadp_0_anthropic-ipo-debut.jpeg?v=1797630527&w=1920&h=1080",
+      "imageCredit": "CNBC（Reuters）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+      },
+      "related": [
+        {
+          "name": "CNBC（Nasdaq-100 納入）",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
+        }
+      ],
+      "published": "2026-12-18T21:24:04Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Google 推出 Gemini Helium：主打高頻程式任務，稱可降低 20% 至 30% 成本",
+      "summary": "Google 週五發表 Gemini Helium，定位為處理修 bug、多步驟辦公任務等大量工作的「主力」模型，可與更強的模型搭配使用。節省幅度為 Google 內部測試的自家估算。",
+      "points": [
+        "Google 稱 Helium 完成程式回合的速度最高可達既有日常模型 Gemini Hydrogen 的兩倍；開發者取消或回復其修改的比例比前代低 40%",
+        "定價比 OpenAI 與 Anthropic 同級模型便宜 25%",
+        "向開發者及 Gemini app、Google 搜尋與 Workspace 的付費用戶推出，部分免費 Gemini app 用戶也會取得"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+      },
+      "published": "2026-12-18T16:00:01Z"
+    },
+    {
+      "tag": "晶片",
+      "title": "Micron 執行長：看不到供給何時追上需求，但股價週五仍下跌約 6%",
+      "summary": "作為 2026 年最後一家公布財報的主要 AI 基礎建設廠商，Micron 財報優於預期、財測小幅勝過預期，執行長 Mehrotra 對 CNBC 表示「看不到供給何時追上需求」。不過市場更在意 2027 年之後的不確定性，股價下跌約 6%。",
+      "points": [
+        "Micron 股價本季累計下跌 24%，但今年仍上漲逾 180%；Nasdaq 第四季下跌 9%（截至週四收盤）",
+        "Mehrotra 表示 HBM 已銷售一空至 2027 年且價格已敲定；DRAM 資料中心需求高於上一季預期，NAND 因消費市場轉弱而下滑",
+        "Micron 週四宣布在紐約州 Marcy 興建 250 億美元的先進封裝廠；前一天 Samsung 宣布在德州 Taylor 再蓋三座晶圓廠、台積電宣布 226 億美元的 2 奈米新廠"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108574089-1797562556760-gettyimages-2310322735-vcg111690067430.jpeg?v=1797595803&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+      },
+      "published": "2026-12-18T12:00:01Z"
+    },
+    {
+      "tag": "政策",
+      "title": "紐約聯準銀行總裁 Williams：AI 相關投資推升需求與物價，恐需更高利率",
+      "summary": "Williams 週五在 CNBC 表示，AI 相關投資與支出造成「相當顯著且更持久的需求衝擊」，推升消費者與企業物價，未來幾年將帶來更多通膨壓力，意味利率需「稍微更高」。",
+      "points": [
+        "聯邦公開市場委員會一個多星期前一致決議升息 1 碼，為 9 月以來第二次；CME FedWatch 顯示市場預期 1 月再升息的機率為 85%",
+        "白宮國家經濟委員會主任 Hassett 則認為供給面衝擊正在消退、Fed 可以放鬆，與 Williams 看法相左",
+        "Williams 也表示預期通膨在未來幾年會降溫；Chicago Fed 總裁 Goolsbee 週四也有類似看法"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+      },
+      "published": "2026-12-18T14:32:22Z"
+    }
+  ]
+}
