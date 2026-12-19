@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-20",
+  "coverage": "美國時間 2026/12/19（週六）",
+  "title": "AI 協助粉絲讓 GTA VI 跑上 PC、Take-Two 發下架通知；GPT-6.2 Astra 22 分鐘認出無名畫家",
+  "intro": "本期僅整理 4 則：美國週六新聞稀少，且 TechCrunch、Axios 等來源擋下程式讀取，無法讀過原文的新聞不收錄，故以 CNBC、Engadget、The Verge 已讀過原文的報導為主。主軸是 AI 與創作：粉絲用 AI 程式工具把外洩的 GTA VI 主機版本移植到 PC，Epic 高層「AI 能做出 GTA」的說法引發反駁，OpenAI 的模型則協助歷史學家辨識 1808 年無名速寫本的作者，另有 The Verge 的年終 AI 回顧。",
+  "items": [
+    {
+      "tag": "產業",
+      "title": "粉絲用 AI 程式工具讓外洩的 GTA VI 跑上 PC，Take-Two 已對多個版本發出下架通知",
+      "summary": "GTA VI 11 月 19 日只登上 PlayStation 與 Xbox 後，Xbox 開發版本外洩，粉絲借助 AI 程式工具把遊戲移植到 PC。CNBC 報導其中一個非官方版本在高階電腦上約以接近 30 fps 執行，效能與主機版相近。",
+      "points": [
+        "Rockstar 表示主機版首日零售銷售額為 37.9 億美元；PC 版尚未公布上市日期",
+        "Take-Two 12 月 15 日透過 GitHub 公布針對多個非官方 PC 版本（包括「LARP」與「Foxhound」）的著作權下架通知",
+        "開發者表示常用 Claude 訂閱降低成本；Anthropic 早前已調整 Claude Code 指示，勸阻使用者重製既有遊戲",
+        "分析師預期這些版本對日後官方 PC 版銷售影響有限，因為玩家仍需官方版才能使用線上多人功能"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+      },
+      "published": "2026-12-19T09:46:52Z"
+    },
+    {
+      "tag": "產業",
+      "title": "The Verge：「AI 當然做不出 GTA VI」，回應 Epic 高層言論",
+      "summary": "Epic Games 營運長 Daniel Vogel 上週稱 GTA 是「可拆解功能的傑作」，其中沒有一項是 AI 做不到的，並設想小型團隊可在三到四個月內做出大型單人開放世界遊戲。The Verge 編輯 Andrew Webster 撰文反駁，認為這類說法忽略了讓 GTA 這類作品打動人的人為創作細節，且沒有證據支持。",
+      "points": [
+        "這是 The Verge 的評論文章，反映作者立場，並非事實查核報導",
+        "文中指 GTA VI 是美國史上首發最大的電玩遊戲，並強調其細節出自人力設計"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "imageCredit": "The Verge（Rockstar Games）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+      },
+      "published": "2026-12-19T14:00:00Z"
+    },
+    {
+      "tag": "研究",
+      "title": "OpenAI GPT-6.2 Astra 用 22 分鐘判斷 1808 年無名速寫本作者，歷史學家以日誌手稿證實",
+      "summary": "加拿大 Wilfrid Laurier 大學歷史教授 Mark Humphries 在 Substack 寫道，他上傳速寫本照片與一篇論文後，GPT-6.2 Astra 以 22 分鐘推論出作者很可能是法國貴族暨英軍軍官 Chabot，並指出一份鮮為人知的 1808 年旅行日誌。Humphries 調閱微縮膠卷後，確認日誌筆跡與速寫本圖說相符。",
+      "points": [
+        "模型先排除 Humphries 原本懷疑的兩人，再比對旅行日期與人物行蹤；結論仍保守，只說 Chabot「很可能」是作者",
+        "同樣的提示給 Anthropic 的 Claude Fable 5.2，約 35 分鐘後也指向 Chabot，但沒有找到那份日誌",
+        "部分歷史學家認為人類研究者也找得到同樣文件；Humphries 則說整理成文仍花了約三個工作天，並認為 AI 尚不足以取代歷史學家的高階詮釋"
+      ],
+      "image": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg",
+      "imageCredit": "Engadget（Mark Humphries via Substack）",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/"
+      },
+      "published": "2026-12-19T22:30:00Z"
+    },
+    {
+      "tag": "產業",
+      "title": "The Verge 年終 AI 回顧：模型更強、公司更富、大眾更憤怒",
+      "summary": "The Verge 資深 AI 記者 Hayden Field 與總編輯 Nilay Patel 在 Decoder 節目回顧 2026：AI 從聊天機器人走向代理人，模型能力大幅提升，但公眾對資料中心、資金規模與科技執行長出入白宮的不滿也升高。",
+      "points": [
+        "節目提到 Anthropic 由企業服務公司轉為上市公司，Nvidia 執行長黃仁勳成為國會聽證會焦點，新一屆民主黨國會誓言追究科技業責任",
+        "節目最後還有對來年的預測，屬於媒體評論內容"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "imageCredit": "The Verge（Decoder 節目圖）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+      },
+      "published": "2026-12-19T15:00:00Z"
+    }
+  ]
+}
