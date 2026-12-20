@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-21",
+  "coverage": "美國時間 2026/12/20（週日）",
+  "title": "Anthropic 下一代 Opus 將封鎖預訓練研究，Musk、Nvidia 批評；參議院通過 AI 晶片出口管制",
+  "intro": "本期僅整理 4 則：美國週日新聞較少，且 Axios、Reuters 等來源無法讀取原文，未讀過原文的新聞不收錄；各來源擋下程式讀取，無法確認 og:image，故本期不附圖。主軸是 Anthropic 限制 Claude 協助 AI 預訓練研究引發的批評，以及參議院一致通過新版晶片出口管制。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "Anthropic 宣布下一代 Opus 將封鎖預訓練研究協助，Musk、Hugging Face、Nvidia 出面批評",
+      "summary": "Anthropic 共同創辦人 Sam McCandlish 週五晚間發文表示，下一代 Opus 模型將不再協助 LLM 預訓練資料、tokenizer、模型架構、優化器與擴展等工作，理由是避免失控的 AI 進展。CNBC 指出，此舉已招來業界批評。",
+      "points": [
+        "Anthropic 以「算力倍增器」（讓更少晶片產出更多 AI 能力的演算法改進）為由，擔心其外流會幫助中國業者追趕，或催生失控、能自我打造的模型",
+        "財務模型、推薦系統、詐欺偵測等研究仍不受限；Anthropic 自己仍會用前沿模型開發更先進的 AI",
+        "McCandlish 自承「預期這個做法不受歡迎」；TechCrunch 報導，被封鎖時會明確提示並可改用舊模型，目標是讓模型在 AI 研究上不超過 Claude Opus 5.5",
+        "Musk 說過去這類「防護」波及範圍太大；Hugging Face 執行長 Delangue 稱這是「非常糟糕的決定」；Nvidia 官方 AI 帳號則發文表示「限制研究讓我們困惑」",
+        "TechCrunch 引述 Epic 執行長 Tim Sweeney 等人批評此舉並非安全功能，Anthropic 則表示偏好由法律統一規範所有前沿開發者"
+      ],
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      },
+      "related": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        }
+      ],
+      "published": "2026-12-20T18:14:00Z"
+    },
+    {
+      "tag": "政策",
+      "title": "美國參議院一致通過新版 AI 晶片出口管制，送交眾議院",
+      "summary": "TechCrunch 報導，參議院以一致同意方式通過 S. 6088，整合 AI Overwatch Act、Chip Security Act 與 Match Act 的條文；這些條文原本都在一項未能過關的國防預算法案中。法案目標是阻止最強 AI 晶片輸往中國、伊朗等對手國。",
+      "points": [
+        "法案也禁止向這些國家的企業出售晶片製造設備，並要求業者追蹤先進晶片所在位置",
+        "TechCrunch 引述 Reuters：眾議院最快週一（12/21）處理",
+        "參議員 Warren 稱這是確保美國先進科技不落入中國等國手中的「關鍵一步」"
+      ],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+      },
+      "published": "2026-12-20T21:05:00Z"
+    },
+    {
+      "tag": "產業",
+      "title": "a16z 的 Casado 靠 AI 賺大錢，卻在家打造「Westworld」與 AI 代理管理的智慧家庭",
+      "summary": "TechCrunch 報導，a16z 合夥人 Martin Casado 今年的投資組合出場包含 Cursor 以 600 億美元賣給 SpaceX，a16z 持股約 10%。他同時直言，除了寫程式，現今的 AI 代理能力仍然「很爛」，並以兩個個人專案測試。",
+      "points": [
+        "專案一是持續運作的虛擬世界，AI 角色不論有沒有玩家都會繼續生活；他坦言只是「勉強運作」，遇到上下文腐化、排程任務等問題",
+        "專案二是讓 AI 代理（SpaceX 的 Grokbot）用 2 萬美元與信用卡買設備改造自家：它買了智慧燈泡、Mac Mini、恆溫器，無法確認燈有沒有亮時還下單買攝影機",
+        "他表示這類實驗讓人不再杞人憂天：「連一顆燈泡都開不好」"
+      ],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+      },
+      "published": "2026-12-20T16:10:00Z"
+    },
+    {
+      "tag": "生活",
+      "title": "《沙丘：第三部》導演維勒納夫：片中「沒有 AI」",
+      "summary": "丹尼·維勒納夫在《洛杉磯時報》訪問中表示《沙丘：第三部》有大量電腦生成影像，但沒有使用 AI。TechCrunch 指該片本週末上映，並是史上最大票房週末的一部分。",
+      "points": [
+        "他不批評使用 AI 的創作者，前提是 AI 只是「人類創意的延伸工具」；若取代人類創意就有問題",
+        "他認為下指令給電腦不涉及學習與人生經驗，只是在重複既有作品",
+        "主演 Timothée Chalamet 日前在 SNL 呼籲為 AI 設置護欄"
+      ],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+      },
+      "published": "2026-12-20T21:48:00Z"
+    }
+  ]
+}
