@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2026-12-22",
+      "title": "Anthropic 推出 Opus 5.6／Sonnet 5.6、OpenAI 開放 GPT-Ada；眾議院 331 比 0 通過 AI 晶片出口管制",
+      "count": 7
+    },
+    {
       "date": "2026-12-21",
       "title": "Anthropic 下一代 Opus 將封鎖預訓練研究，Musk、Nvidia 批評；參議院通過 AI 晶片出口管制",
       "count": 4
