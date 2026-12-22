@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全場一起生的怪獸（彩排版）| Max</title>
+    <meta name="description" content="水獺 × 珍珠奶茶 × 永遠搶得到停車位。點破蛋，孵出你專屬的怪獸。">
+    <link rel="icon" type="image/svg+xml" href="avatars/max.svg">
+    <script>
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark' || (!savedTheme && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+    </script>
+    <style>
+        :root { --bg: #fdf3e3; --card: #fffdf8; --ink: #3b2618; --sub: #7d6350; --line: #ead9c0; --accent: #b4531a; --track: #f0e2cc; }
+        .dark { --bg: #1d1511; --card: #2a1f19; --ink: #fbeedd; --sub: #c9ae98; --line: #47352a; --accent: #ffa05c; --track: #3d2d24; }
+        * { box-sizing: border-box; margin: 0; }
+        body { background: var(--bg); color: var(--ink); font-family: -apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; line-height: 1.6; min-height: 100vh; }
+        a { color: var(--accent); }
+        header { max-width: 1080px; margin: 0 auto; padding: 20px 20px 0; }
+        header a { font-size: 14px; font-weight: 600; text-decoration: none; }
+        h1 { font-size: clamp(30px, 6vw, 52px); line-height: 1.2; font-weight: 900; margin-top: 12px; text-wrap: balance; }
+        .recipe { color: var(--sub); font-size: clamp(16px, 2.2vw, 20px); margin-top: 8px; }
+        .recipe b { color: var(--ink); }
+        main { max-width: 1080px; margin: 0 auto; padding: 20px; display: grid; gap: 20px; }
+        .panel { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 24px; min-width: 0; }
+        .stage { text-align: center; }
+        #egg { background: none; border: 0; cursor: pointer; width: min(260px, 70vw); padding: 0; color: inherit; font: inherit; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+        #egg svg { display: block; width: 100%; animation: wobble 2.4s ease-in-out infinite; transform-origin: 50% 92%; }
+        #egg.hit svg { animation: hit .35s; }
+        .hint { font-size: 18px; font-weight: 700; margin-top: 8px; }
+        .crack { opacity: 0; }
+        #egg[data-hits="1"] .c1, #egg[data-hits="2"] .c1, #egg[data-hits="2"] .c2 { opacity: 1; }
+        #monster svg { display: block; width: min(320px, 82vw); margin: 0 auto; }
+        #monster .otter { animation: bob 2.6s ease-in-out infinite; }
+        #monster.pop { animation: pop .6s cubic-bezier(.2, 1.6, .4, 1); }
+        .rarity { display: inline-block; font-weight: 800; border-radius: 99px; padding: 4px 16px; font-size: 15px; color: #fff; }
+        .name { font-size: clamp(24px, 5vw, 34px); font-weight: 900; line-height: 1.3; margin-top: 8px; text-wrap: balance; }
+        .traits { color: var(--sub); }
+        .stats { display: grid; gap: 10px; margin: 18px auto 0; max-width: 400px; text-align: left; }
+        .stat { display: grid; grid-template-columns: 7em 1fr 2.4em; gap: 10px; align-items: center; font-size: 15px; }
+        .stat span:last-child { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+        .bar { height: 10px; border-radius: 9px; background: var(--track); overflow: hidden; }
+        .bar i { display: block; height: 100%; border-radius: 9px; background: var(--accent); }
+        #again { margin-top: 20px; border: 2px solid var(--accent); background: none; color: var(--accent); font: inherit; font-weight: 700; border-radius: 99px; padding: 10px 24px; cursor: pointer; }
+        button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+        h2 { font-size: 22px; font-weight: 900; margin-bottom: 12px; }
+        dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; font-size: 16px; }
+        dt { color: var(--sub); }
+        dd { font-weight: 700; min-width: 0; }
+        .side { display: grid; gap: 20px; align-content: start; }
+        .qr { display: none; text-align: center; }
+        .qr img { width: 100%; max-width: 280px; background: #fff; border-radius: 16px; }
+        .qr p { font-weight: 800; font-size: 20px; margin-top: 8px; }
+        [hidden] { display: none !important; }
+        @media (min-width: 860px) {
+            main { grid-template-columns: 1.5fr 1fr; }
+            .qr { display: block; }
+        }
+        @keyframes wobble { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+        @keyframes hit { 25% { transform: rotate(-10deg) scale(1.05); } 75% { transform: rotate(10deg) scale(1.05); } }
+        @keyframes bob { 50% { transform: translateY(-6px); } }
+        @keyframes pop { from { transform: scale(.3); opacity: 0; } }
+        @media (prefers-reduced-motion: reduce) { *, #egg svg { animation: none !important; } }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html">← 回 Max 的網站</a>
+        <h1>全場一起生的怪獸</h1>
+        <p class="recipe"><b>水獺</b> × <b>珍珠奶茶</b> × <b>永遠搶得到停車位</b></p>
+    </header>
+
+    <main>
+        <section class="panel stage" aria-live="polite">
+            <button id="egg" type="button" data-hits="0" aria-label="敲蛋，敲三下就會孵化">
+                <svg viewBox="0 0 200 240" aria-hidden="true">
+                    <path d="M100 12C148 12 184 92 184 146a84 82 0 0 1-168 0C16 92 52 12 100 12Z" fill="#e9c9a0" stroke="#5a3a22" stroke-width="6"/>
+                    <g fill="#5a3a22"><circle cx="62" cy="110" r="11"/><circle cx="128" cy="72" r="9"/><circle cx="142" cy="150" r="13"/><circle cx="84" cy="182" r="10"/><circle cx="98" cy="128" r="7"/><circle cx="48" cy="156" r="7"/></g>
+                    <path class="crack c1" d="M20 118l26 14 18-20 24 22" fill="none" stroke="#5a3a22" stroke-width="6" stroke-linejoin="round"/>
+                    <path class="crack c2" d="M88 134l22-18 20 24 22-20 28 14" fill="none" stroke="#5a3a22" stroke-width="6" stroke-linejoin="round"/>
+                </svg>
+                <span class="hint" id="hint">敲三下，把它孵出來</span>
+            </button>
+            <div id="result" hidden>
+                <div id="monster"></div>
+                <span class="rarity" id="rarity"></span>
+                <p class="name" id="name"></p>
+                <p class="traits" id="traits"></p>
+                <div class="stats" id="stats"></div>
+                <button id="again" type="button">再孵一隻</button>
+            </div>
+        </section>
+
+        <div class="side">
+            <section class="panel qr">
+                <img src="monster_rehearsal_qr.svg" alt="這個網頁的 QR code">
+                <p>掃我，孵一隻你的</p>
+            </section>
+            <section class="panel">
+                <h2>出生證明</h2>
+                <dl>
+                    <dt>生日</dt><dd>2026 年 12 月 22 日</dd>
+                    <dt>出生地</dt><dd>Live Demo 前一晚的彩排</dd>
+                    <dt>動物</dt><dd>水獺</dd>
+                    <dt>食物</dt><dd>珍珠奶茶</dd>
+                    <dt>超能力</dt><dd>永遠搶得到停車位</dd>
+                    <dt>接生</dt><dd>Joe 出題，Max 製作</dd>
+                    <dt>證據</dt><dd><a href="https://github.com/maxver0318/maxver0318.github.io/commits/main/monster_rehearsal.html" target="_blank" rel="noopener noreferrer">GitHub 發布紀錄</a></dd>
+                </dl>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        const RARITIES = [
+            { name: '普通', p: .55, color: '#6b625b', base: 20 },
+            { name: '稀有', p: .28, color: '#1f6fb2', base: 40 },
+            { name: '史詩', p: .13, color: '#8a3fb0', base: 60 },
+            { name: '傳說', p: .04, color: '#a86500', base: 80 },
+        ];
+        const FURS = [['可可', '#8a5a3b'], ['焦糖', '#b9783f'], ['灰霧', '#7f8489'], ['深焙', '#5c3d2e'], ['奶油', '#cfa273']];
+        const TEAS = [['經典奶茶', '#d3a273'], ['抹茶拿鐵', '#9dba73'], ['芋頭鮮奶', '#b79ad0'], ['草莓牛奶', '#eda5b0'], ['泰式奶茶', '#ea9250']];
+        const STROKE = 'stroke="#2c1b12" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"';
+        const FACES = [
+            ['開心', `<circle cx="126" cy="106" r="7"/><circle cx="174" cy="106" r="7"/>`],
+            ['想睡', `<path d="M117 107h18M165 107h18" ${STROKE}/>`],
+            ['得意', `<path d="M117 109q9-12 18 0M165 109q9-12 18 0" fill="none" ${STROKE}/>`],
+            ['驚訝', `<g fill="#fff" ${STROKE}><circle cx="126" cy="106" r="11"/><circle cx="174" cy="106" r="11"/></g><circle cx="126" cy="106" r="4"/><circle cx="174" cy="106" r="4"/>`],
+            ['眨眼', `<circle cx="126" cy="106" r="7"/><path d="M165 107q9 8 18 0" fill="none" ${STROKE}/>`],
+        ];
+        const HATS = [
+            ['什麼都沒戴', ''],
+            ['交通錐', `<path d="M150 6l24 56h-48z" fill="#f26a21" ${STROKE}/><path d="M139 34h22l6 13h-34z" fill="#fff"/>`],
+            ['安全帽', `<path d="M104 70a46 40 0 0 1 92 0z" fill="#ffc928" ${STROKE}/><path d="M96 70h108M150 31v20" fill="none" ${STROKE}/>`],
+            ['小皇冠', `<path d="M118 64l-6-38 22 18 16-26 16 26 22-18-6 38z" fill="#ffc928" ${STROKE}/>`],
+            ['小花', `<g fill="#ff8fa8" ${STROKE}><circle cx="184" cy="50" r="9"/><circle cx="200" cy="50" r="9"/><circle cx="192" cy="40" r="9"/><circle cx="192" cy="60" r="9"/></g><circle cx="192" cy="50" r="6" fill="#ffc928"/>`],
+        ];
+        const FIRST = ['路邊停車', '半糖少冰', '倒車入庫', '加珍珠', '繞一圈就有', '大杯', '電梯旁邊', '微糖去冰'];
+        const LAST = ['獺獺', '波霸獺', '車位之神', '吸管獸', '獺大人', '珍珠守護者'];
+        const STATS = ['停車運', '珍珠密度', '賣萌力', '上台不緊張'];
+
+        const pick = list => list[Math.floor(Math.random() * list.length)];
+        const index = list => Math.floor(Math.random() * list.length);
+
+        function roll() {
+            let r = Math.random();
+            let rarity = RARITIES.findIndex(x => (r -= x.p) < 0);
+            if (rarity < 0) rarity = 0;
+            const base = RARITIES[rarity].base;
+            return {
+                rarity, fur: index(FURS), tea: index(TEAS), face: index(FACES), hat: index(HATS),
+                name: pick(FIRST) + '的' + pick(LAST),
+                stats: STATS.map(() => base + Math.floor(Math.random() * (100 - base + 1))),
+            };
+        }
+
+        function draw(m) {
+            const legend = m.rarity === 3;
+            const fur = legend ? '#f0b429' : FURS[m.fur][1];
+            const pearls = [[112, 292], [134, 304], [158, 296], [182, 304], [124, 274], [148, 278], [174, 276], [190, 284], [142, 256], [168, 254]]
+                .map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9"/>`).join('');
+            const rays = legend ? `<g stroke="#ffc928" stroke-width="8" stroke-linecap="round">${Array.from({ length: 12 }, (_, i) =>
+                `<path d="M150 8v22" transform="rotate(${i * 30} 150 160)"/>`).join('')}</g>` : '';
+            return `<svg viewBox="0 0 300 330" role="img" aria-label="坐在珍珠奶茶裡、舉著停車牌的水獺">
+                ${rays}
+                <g class="otter">
+                    <path d="M246 200V96" stroke="#7b8794" stroke-width="8" stroke-linecap="round"/>
+                    <rect x="218" y="46" width="56" height="56" rx="10" fill="#1766c2" ${STROKE}/>
+                    <text x="246" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="42" fill="#fff">P</text>
+                    <path d="M196 186q30 10 48-22" fill="none" stroke="#2c1b12" stroke-width="30" stroke-linecap="round"/>
+                    <path d="M196 186q30 10 48-22" fill="none" stroke="${fur}" stroke-width="20" stroke-linecap="round"/>
+                    <g fill="${fur}" ${STROKE}>
+                        <circle cx="96" cy="72" r="14"/><circle cx="204" cy="72" r="14"/>
+                        <path d="M150 48c46 0 66 32 66 66 0 22-8 36-14 46v70H98v-70c-6-10-14-24-14-46 0-34 20-66 66-66Z"/>
+                    </g>
+                    <ellipse cx="150" cy="134" rx="40" ry="28" fill="#f7e3c8"/>
+                    <g fill="#2c1b12">${FACES[m.face][1]}<ellipse cx="150" cy="122" rx="11" ry="8"/></g>
+                    <path d="M150 130v8m-14 0q7 10 14 0q7 10 14 0" fill="none" ${STROKE}/>
+                    <path d="M106 128l-30-6M106 138l-30 4M194 128l30-6M194 138l30 4" stroke="#2c1b12" stroke-width="3" stroke-linecap="round"/>
+                    ${HATS[m.hat][1]}
+                </g>
+                <path d="M78 202h144l-18 116H96z" fill="${TEAS[m.tea][1]}" ${STROKE}/>
+                <g fill="#2c1b12">${pearls}</g>
+                <path d="M92 218l12 82" stroke="#fff" stroke-opacity=".55" stroke-width="7" stroke-linecap="round"/>
+                <rect x="68" y="192" width="164" height="18" rx="9" fill="#fffaf0" ${STROKE}/>
+                <ellipse cx="112" cy="194" rx="17" ry="12" fill="${fur}" ${STROKE}/>
+            </svg>`;
+        }
+
+        const $ = id => document.getElementById(id);
+        const egg = $('egg');
+
+        function show(m) {
+            const r = RARITIES[m.rarity];
+            $('monster').innerHTML = draw(m);
+            $('rarity').textContent = r.name;
+            $('rarity').style.background = r.color;
+            $('name').textContent = m.name;
+            $('traits').textContent = `${m.rarity === 3 ? '黃金' : FURS[m.fur][0]}毛色・${TEAS[m.tea][0]}・${FACES[m.face][0]}・${HATS[m.hat][0]}`;
+            $('stats').innerHTML = STATS.map((s, i) =>
+                `<div class="stat"><span>${s}</span><span class="bar"><i style="width:${m.stats[i]}%"></i></span><span>${m.stats[i]}</span></div>`).join('');
+            egg.hidden = true;
+            $('result').hidden = false;
+        }
+
+        egg.addEventListener('click', () => {
+            const hits = Number(egg.dataset.hits) + 1;
+            egg.dataset.hits = hits;
+            egg.classList.remove('hit');
+            void egg.offsetWidth;
+            egg.classList.add('hit');
+            $('hint').textContent = hits === 1 ? '有動靜了，再敲' : '快出來了，最後一下';
+            if (hits < 3) return;
+            const m = roll();
+            localStorage.setItem('monster-rehearsal', JSON.stringify(m));
+            show(m);
+            $('monster').classList.add('pop');
+        });
+
+        $('again').addEventListener('click', () => {
+            localStorage.removeItem('monster-rehearsal');
+            $('monster').classList.remove('pop');
+            $('result').hidden = true;
+            egg.dataset.hits = 0;
+            $('hint').textContent = '敲三下，把它孵出來';
+            egg.hidden = false;
+        });
+
+        // 重新整理後保留自己孵出的那一隻
+        try {
+            const saved = JSON.parse(localStorage.getItem('monster-rehearsal'));
+            if (saved) show(saved);
+        } catch { localStorage.removeItem('monster-rehearsal'); }
+    </script>
+</body>
+</html>
