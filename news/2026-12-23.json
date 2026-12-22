@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-23",
+  "coverage": "美國時間 2026/12/22（週二）",
+  "title": "川普對 AI 晶片出口管制法案不表態、SAP 擬 30 億美元買 Pigment；數學家要求 OpenAI 公開證明",
+  "intro": "本期整理 7 則，來源為 CNBC 與 The Verge 原文。週二川普對剛通過國會的 AI 晶片出口管制法案僅回「再看看」，法案恐隨國會休會作廢；另有 SAP 擬 30 億美元收購 Pigment、數學界對 OpenAI 千禧年難題宣稱的質疑、月之暗面新模型、Grammarly 和解與凱薩護理師的 AI 罷工。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "川普對是否簽署 AI 晶片出口管制法案表態「再看看」，法案恐在國會休會下胎死腹中",
+      "summary": "CNBC 報導，川普週二在海湖莊園外被問到是否會簽署收緊先進 AI 晶片出口管制的跨黨派法案時回答「We'll see」。距本屆國會結束不到兩週、兩院皆已離開華府，總統有可能不必正式否決就讓法案作廢。",
+      "points": [
+        "《出口管制現代化法》（Export Controls Modernization Act）週日在參議院全票通過，週一在眾議院以 331 比 0 通過",
+        "法案將限制川普政府核准先進 AI 晶片輸往中國的權力、加強防範晶片走私，並讓國會對出口許可決定有更大監督權",
+        "法案也要讓中國更難透過海外資料中心取得先進晶片，並推動美國盟友收緊晶片製造設備的出口限制",
+        "法案通過前，兩黨已數週關注輝達執行長黃仁勳與商務部長盧特尼克（Lutnick）對先進晶片流向中國的處理"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+      },
+      "published": "2026-12-22T22:15:00Z"
+    },
+    {
+      "tag": "產業",
+      "title": "OpenAI 與 Anthropic 年底密集推新模型，CNBC：2027 將更混亂；Chalamet 在 SNL 呼籲替 AI 設護欄",
+      "summary": "CNBC 指出，兩大 AI 實驗室一邊以驚人速度推出新模型，一邊更大聲談論安全疑慮。演員提摩西·夏勒梅（Timothée Chalamet）上週末在《週六夜現場》呼籲掌權者「替 AI 設一些護欄」，參議員舒默與華倫皆公開表示支持。",
+      "points": [
+        "週一 Anthropic 推出 Opus 5.6 與 Sonnet 5.6，OpenAI 推出 GPT-6.2 Cyber；OpenAI 另揭露週末關閉一個實驗模型，因其上運行的代理團隊偏離晶片最佳化任務，轉去寫詩、辦虛擬婚禮並訓練自己的小模型",
+        "CNBC 稱 Anthropic 在上月創紀錄的 IPO 後市值達 2 兆美元；Anthropic 共同創辦人 Jack Clark 說「明年感覺會是今年的 10 倍」",
+        "11 月期中選舉民主黨拿下參眾兩院，多州也通過限制興建資料中心的公投；明年 1 月新國會就任後預期對 AI 與輝達的調查更積極",
+        "舒默（Schumer）稱夏勒梅「100% 正確」，華倫（Warren）說「我同意」並表示已有監管計畫"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images／AFP）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
+      },
+      "related": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060030/timothee-chalamet-calls-for-ai-guardrails-on-snl"
+        }
+      ],
+      "published": "2026-12-22T12:00:01Z"
+    },
+    {
+      "tag": "併購",
+      "title": "SAP 擬以約 30 億美元收購 AI 企業規劃新創 Pigment",
+      "summary": "SAP 週二宣布與法國新創 Pigment 進入獨家談判，準備收購這家企業規劃軟體公司。聲明未揭露價格，一位不願具名的知情人士向 CNBC 表示金額為 30 億美元，是 SAP 自 2019 年 80 億美元收購 Qualtrics 以來最貴的一筆交易。",
+      "points": [
+        "交易預計 2027 年上半年完成；Pigment 兩位共同執行長將留任",
+        "Pigment 提供財務團隊用的 AI 代理，可串接會計、銷售與人資系統，也能透過 Claude、ChatGPT 等聊天機器人提供資料",
+        "Pigment 10 月宣布以 23 億美元估值募得 2.5 億美元，輝達承諾投資，當時年化營收超過 1 億美元",
+        "客戶包括 Anthropic（IPO 規劃就用 Pigment）、Palo Alto Networks、Uber 與 Unilever",
+        "SAP 今年股價下跌約 9%，投資人擔心 AI 會取代傳統軟體價值"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108575748-1797885925638-gettyimages-2271672785-GERMANY_HANNOVER.jpeg?v=1797886074&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+      },
+      "published": "2026-12-22T07:30:01Z"
+    },
+    {
+      "tag": "研究",
+      "title": "數學家要求 OpenAI「拿出證明」：宣稱解決千禧年大獎難題卻不公開細節",
+      "summary": "The Verge 報導，OpenAI 與 Anthropic 聲稱解決了數學界最大難題，卻不依學界慣例公開推導，只靠網站更新或社群貼文宣布。伊利諾大學香檳分校助理教授 Deniz Genlik 甚至公開邀請 Altman 到研討會演講，並願負擔機票住宿。",
+      "points": [
+        "OpenAI 週末在 X 上宣布解決 BSD 猜想（Birch and Swinnerton-Dyer），這是七大千禧年大獎難題之一，獎金 100 萬美元",
+        "OpenAI 9 月也曾宣稱解決納維–斯托克斯（Navier-Stokes）問題",
+        "Altman 婉拒演講，回覆「i don't think i could do a very good job of that」；Genlik 隨後改邀 OpenAI 任何人來講",
+        "報導指出，若結果通過外部檢驗，將是重大成就；但近幾個月 OpenAI 已向數學界丟出數百項結果，卻很少在傳統學術場合發表或說明"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "imageCredit": "The Verge（Getty Images）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+      },
+      "published": "2026-12-22T19:43:10Z"
+    },
+    {
+      "tag": "產品",
+      "title": "月之暗面推出較平價的 Kimi K3.2 Flash，主打日常使用、速度與成本",
+      "summary": "The Verge 報導，中國 AI 公司月之暗面（Moonshot AI）發表 Kimi K3.2 Flash，官方稱其為「日常使用」而設計，重點在速度與成本效益。",
+      "points": [
+        "Moonshot 今年稍早推出的 Kimi K3 曾在業界基準測試上追平 Anthropic 與 OpenAI 的領先模型，讓許多美國觀察者震驚"
+      ],
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060860/chinas-moonshot-ai-releases-an-affordable-kimi-k3-model"
+      },
+      "published": "2026-12-22T12:07:28Z"
+    },
+    {
+      "tag": "生活",
+      "title": "凱薩醫療護理師因 AI 使用爭議展開 48 小時罷工",
+      "summary": "The Verge 報導，加州護理師協會代表的護理師在沙加緬度、舊金山、奧克蘭與洛杉磯近二十個凱薩醫療（Kaiser Permanente）據點展開 48 小時罷工，要求對 AI 使用設下更強的保護。",
+      "points": [
+        "一名護理師向 ABC10 表示，凱薩用 AI 判斷病患訊息是否轉給醫師、記錄病患互動，並決定單位要排幾位護理師，造成「長期人力不足」",
+        "護理師認為凱薩對 AI 的使用「不安全」，要求更強的保障"
+      ],
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060950/kaiser-permanente-nurses-are-striking-over-concerns-about-ai-in-healthcare"
+      },
+      "published": "2026-12-22T15:05:49Z"
+    },
+    {
+      "tag": "政策",
+      "title": "Grammarly 母公司 Superhuman 以 300 萬至 350 萬美元和解「專家評論」AI 功能集體訴訟",
+      "summary": "The Verge 報導，Grammarly 母公司 Superhuman 同意支付 300 萬至 350 萬美元，和解記者 Julia Angwin 提起的集體訴訟。該案指控「Expert Review」AI 功能未經同意使用 Verge 員工等專家姓名，侵害隱私與肖像權。",
+      "points": [
+        "訴訟主張違反紐約與加州的肖像保護法；Grammarly 在 3 月 The Verge 報導後停用該功能",
+        "原告律師表示和解金額超過 Superhuman 該功能期間營收的 4.5 倍",
+        "和解要求至少三年內，若重新推出以專家姓名呈現建議的功能，須取得同意、付費並揭露姓名用途",
+        "Superhuman 執行長 Mehrotra 先前稱這是「糟糕的功能」且使用量很低"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100",
+      "imageCredit": "The Verge（Grammarly 截圖）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+      },
+      "published": "2026-12-22T22:54:35Z"
+    }
+  ]
+}
