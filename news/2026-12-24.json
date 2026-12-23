@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-24",
+  "coverage": "美國時間 2026/12/23（週三）",
+  "title": "川普警告晶片管制法案恐引發貿易戰、中國考慮稀土反制；ASML 反彈，Anthropic 新模型叫好不叫座",
+  "intro": "本期整理 7 則，來源為 CNBC 與 The Verge 原文。川普對剛通過國會的 AI 晶片出口管制法案提出貿易戰警告，ASML 也計畫遊說修改；另有 Anthropic 新模型與企業採用落差、三大廠搶攻語音 AI、輝達投資版圖與股價、Claude 儲存密碼功能。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "川普警告 AI 晶片出口管制法案恐引發「大規模貿易戰」；中國考慮以稀土禁令報復",
+      "summary": "CNBC 引述《華爾街日報》報導，川普表示國會本週通過的先進 AI 晶片與設備出口管制法案若成為法律，可能衝擊美國晶片業並引發大規模貿易戰。路透社另報導中國正考慮包括全面禁止在內的新稀土出口限制作為反制。",
+      "points": [
+        "川普告訴《華爾街日報》，法案「很可能造成大規模貿易戰，甚至更糟」，並說「晶片市場正在崩跌」",
+        "眾議院週一通過參議院已通過的法案，晶片股週二下跌",
+        "中國商務部發言人表示，若美方堅持單邊行動，中方將堅決採取反制措施",
+        "歐盟執委會週一表示對法案通過「感到遺憾」，並將持續反對任何損害歐盟及成員國的實施方式"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108575691-1797881150151-gettyimages-2310393889-AFP_E37643X.jpeg?v=1797881271&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images／AFP）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+      },
+      "published": "2026-12-23T09:57:33Z"
+    },
+    {
+      "tag": "晶片",
+      "title": "ASML 不滿 MATCH 法案，將遊說修改設備維修條款；法案若生效有 150 天讓盟友對齊",
+      "summary": "CNBC 報導，荷蘭的 ASML 對國會通過的 MATCH 法案感到不滿，據知情人士說，公司打算遊說美國議員，爭取保護已在中國的設備，以及改為逐案申請許可而非全面禁售。",
+      "points": [
+        "法案原文會禁止 ASML 向中國銷售部分較不先進的機台，也不能維修既有設備",
+        "法案若經川普簽署或國會推翻否決而成為法律，將有 150 天讓盟友對齊規則",
+        "ASML 股價週二下跌 3%，第四季累計下跌 21%",
+        "荷蘭政府表示將持續反對法案，歐盟貿易專員預計 1 月赴華府交涉"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108291541-1776230822579-gettyimages-2250757897-NETHERLANDS_FOUQUET.jpeg?v=1783337282&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+      },
+      "published": "2026-12-23T16:24:03Z"
+    },
+    {
+      "tag": "市場",
+      "title": "Anthropic 新模型獲華爾街好評，但 Goldman 追蹤顯示企業 AI 採用率停滯",
+      "summary": "CNBC 指出，Anthropic 本週推出的 Claude Opus 5.6 與 Sonnet 5.6 讓華爾街分析師印象深刻，但商業採用與營收成長卻在放緩，顯示技術進步速度與實際落地之間出現落差。",
+      "points": [
+        "Artificial Analysis 數據顯示 Opus 5.6 領先第二名 3 個指數點，其他前五名模型彼此差距最多 2 點",
+        "StoneX 給予買進評等、目標價 150 美元（週二收盤 137.85 美元）",
+        "高盛的採用率追蹤顯示，11 到 12 月各產業整體採用率停在約 25%，專業、科學與技術服務業的企業使用比例下降 3 個百分點",
+        "Dan Niles 估計 OpenAI 與 Anthropic 合計營收成長從第二季 75%、第三季 47% 降到第四季不到 30%"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108576476-17979743712026-12-21t125740z_1243218580_rc2ccpazaym8_rtrmadp_0_anthropic-ipo.jpeg?v=1797974404&w=1920&h=1080",
+      "imageCredit": "CNBC（路透社）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html"
+      },
+      "published": "2026-12-23T15:35:38Z"
+    },
+    {
+      "tag": "產品",
+      "title": "OpenAI、Anthropic、Meta 同步搶攻語音 AI",
+      "summary": "CNBC 整理，近幾週三家公司都推出能用說話完成工作的產品。OpenAI 的 Skydive 可用語音操控電腦，Anthropic 推出可在幾乎任何 App 口述輸入的「quick write」，Meta 則發表語音對語音模型。",
+      "points": [
+        "OpenAI 上週推出 Skydive，可跨應用程式點擊、輸入與瀏覽；官方稱速度比既有電腦操作能力快 10 倍以上，但運算成本高，Business Premium 用戶用 5 小時就會用完方案額度",
+        "Anthropic 發表 quick write 測試功能並更新語音模式",
+        "Meta 宣布語音對語音模型 Muse Realtime Voice；OpenAI 週五推出 GPT‑Live‑1.2，可同時聽、說與看",
+        "Gartner 指出今年企業語音互動由語音模型自主處理的比例不到 10%，預期 2030 年超過 70%；Pew 十二月調查顯示約 45% 受訪者認為 AI 對社會影響偏負面，高於二月的 40%"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108576477-1797974454500-gettyimages-2308901660-XGETI_TC_128723.jpeg?v=1797974494&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+      },
+      "published": "2026-12-23T12:00:01Z"
+    },
+    {
+      "tag": "產業",
+      "title": "輝達 2026 年至少投資 700 億美元，被稱為「AI 中央銀行」；標普調降其信用評等",
+      "summary": "CNBC 統計，輝達今年參與 148 輪融資，資金流向前沿實驗室、新型雲端業者與 AI 基礎設施公司。分析師認為這些投資多半會以訂單形式回到輝達，但 2027 年規模可能縮減。",
+      "points": [
+        "根據 Dealroom，輝達 2026 年參與 148 輪融資，2025 年為 97 輪",
+        "輝達 12 月 9 日申請文件顯示，本財年前九個月股權投資購買額為 580 億美元，去年同期不到 50 億美元",
+        "輝達參與 OpenAI 的 1,220 億美元募資，並投資 Anthropic，其中 11 月另有 100 億美元",
+        "標普週二將輝達長期信用評等由 AA 調降一級至 AA-，並表示若採取更積極的財務政策可能再降"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108550290-1794503934728-gettyimages-2304264858-media-notitle261112_nppF3.jpeg?v=1794504001&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+      },
+      "published": "2026-12-23T06:00:01Z"
+    },
+    {
+      "tag": "市場",
+      "title": "Altimeter 的 Gerstner：輝達與 CoreWeave「便宜到無法忽視」，已重新買進",
+      "summary": "Altimeter Capital 的 Brad Gerstner 在 CNBC《Halftime Report》表示，公司在 AI 基礎設施股大跌後已重新建立大型部位，但也對明年經濟有些擔憂。",
+      "points": [
+        "輝達 12 月 15 日收盤 119.22 美元，為年內低點，較 10 月高點下跌逾 50%，之後回升至 136 美元以上，預估本益比約 8.7 倍",
+        "CoreWeave 11 月 20 日收於年內低點 39.51 美元，目前超過 55 美元",
+        "Gerstner 表示買進決定是在黃仁勳到國會作證的兩週前後做出",
+        "Altimeter 5 月曾把 AI 基礎設施部位降為小部位，如今為「中大型部位」"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108576938-1798049338473-gettyimages-2304972253-AFP_D7N928Y.jpeg?v=1798049356&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images／AFP）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+      },
+      "published": "2026-12-23T18:50:01Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Claude 與 Duet 代理人可儲存密碼，代為登入網站",
+      "summary": "The Verge 報導，Anthropic 的 Claude 與其 Duet 代理人將可儲存登入資料，以便代用戶登入網站。用戶可選擇一律允許 Claude 登入，或每次都先詢問。",
+      "points": [
+        "Anthropic 表示 Claude 本身看不到密碼，密碼以加密方式儲存"
+      ],
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061928/now-claude-can-save-your-passwords"
+      },
+      "published": "2026-12-23T12:30:23Z"
+    }
+  ]
+}
