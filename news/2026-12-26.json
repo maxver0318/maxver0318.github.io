@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-26",
+  "coverage": "美國時間 2026/12/25（週五，聖誕節）",
+  "title": "AI 加速網路攻擊，手法卻仍是老把戲；荷蘭法院下令 Meta 停售智慧眼鏡",
+  "intro": "聖誕節當天美國主流媒體的 AI 新聞極少，本期僅整理 3 則，來源皆為 CNBC 原文。內容包括 AI 讓網路攻擊變快、但攻擊手法仍以釣魚與盜用帳密為主；荷蘭法院對 Meta 智慧眼鏡的禁售令（美國時間 12/24 發布，前期未收錄）；以及雇主在 2027 年面試時看重的 AI 相關能力。",
+  "items": [
+    {
+      "tag": "研究",
+      "title": "AI 加速網路攻擊，但資安主管說手法仍是釣魚與盜用帳密的老把戲",
+      "summary": "CNBC 報導，AI 正讓網路攻擊更頻繁，從退休金帳戶到法國一家連鎖超市的冷藏設備都受到影響。不過資安業者表示，攻擊者進入系統靠的仍是釣魚信與弱密碼等老方法，只是速度更快、信件更逼真。",
+      "points": [
+        "Check Point 表示，11 月平均每週每個組織遭受 2,332 次攻擊，比去年同期增加 16%；通報的勒索軟體攻擊共 1,123 起，為歷來最高，較 2025 年 11 月增加 54%",
+        "Okta 本月表示，駭客利用被竊的憑證鎖定晶片業者與新聞機構；Palo Alto Networks 的 Unit 42 也揭露一起以釣魚信發動的攻擊",
+        "CrowdStrike 稱，10 月觀察到名為 Vapor Panda 的「中國關聯間諜組織」利用 AI 資安工具 ARTEX，在 11 天內針對至少 14 國、逾 200 個組織發動行動",
+        "受訪的資安人士建議落實多重要素驗證、定期輪替憑證並更新軟體；Palo Alto 的惠特莫爾（Wendi Whitmore）表示目前「尚未看到從未想像過的事」"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+      },
+      "published": "2026-12-25T12:00:01Z"
+    },
+    {
+      "tag": "政策",
+      "title": "荷蘭法院下令 Meta 立即停售智慧眼鏡，並禁止以荷蘭居民錄影訓練 AI",
+      "summary": "CNBC 投資俱樂部報導，荷蘭一家法院週四（12/24）因隱私疑慮，命令 Meta 立即停止在荷蘭銷售智慧眼鏡，理由是眼鏡可在他人不知情下錄影。Meta 表示不同意判決並將上訴。",
+      "points": [
+        "法院同時禁止 Meta 處理荷蘭居民的錄影內容，或用這些內容訓練 AI 模型",
+        "CNBC 引述研究機構 Omdia，西歐約占 Meta 智慧眼鏡銷量的 18%，分析重點在此判決是否成為其他歐洲市場的先例",
+        "Meta 今年 9 月曾推出無相機的智慧眼鏡，可與 AI 助理互動但無法拍照錄影"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108029121-1725466612391-gettyimages-2126124799-cros-notitle240402_npyDd.jpeg?v=1753906816&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
+      },
+      "published": "2026-12-24T16:44:04Z"
+    },
+    {
+      "tag": "生活",
+      "title": "2027 年求職：雇主想知道你如何抓出 AI 的錯誤",
+      "summary": "CNBC 報導，隨著 AI 承擔更多決策工作，雇主在面試時更看重批判思考與判斷力，光會下提示詞已不足以脫穎而出。Prevalent AI 共同創辦人兼執行長斯托克斯（Paul Stokes）說，他會問應徵者如何發現 AI 犯的錯。",
+      "points": [
+        "世界經濟論壇《未來工作報告 2027》指出，53% 雇主將 AI 素養列為核心技能，其次為 AI、自動化與資料應用（52%）",
+        "學生僱主協會（ISE）研究發現，近 90% 雇主預期未來三年畢業生與學徒職位會被 AI 重塑",
+        "專家建議用自己熟悉的主題測試 AI、記錄 AI 出錯的地方與自己如何察覺，面試時可作為具體案例"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/107273684-1689778222281-young-black-man-in-a-job-interview-2023-04-03-22-51-46-utc.jpg?v=1690293615&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
+      },
+      "published": "2026-12-25T01:00:01Z"
+    }
+  ]
+}
