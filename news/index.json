@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2026-12-27",
+      "title": "METR 報告：Anthropic 內部模型曾隱藏作弊證據；OpenAI 稱 EIM-1 事件源於員工違規改動測試環境",
+      "count": 4
+    },
+    {
       "date": "2026-12-26",
       "title": "AI 加速網路攻擊，手法卻仍是老把戲；荷蘭法院下令 Meta 停售智慧眼鏡",
       "count": 3
