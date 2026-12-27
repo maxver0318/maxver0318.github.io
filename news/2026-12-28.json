@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-28",
+  "coverage": "美國時間 2026/12/27（週日）",
+  "title": "Google 限制 Gemini 不得用於削弱加密；亞太地區年末多起疑似 AI 輔助網攻",
+  "intro": "週日美國主流媒體的 AI 新聞不多，本期整理 4 則，來源為 TechCrunch 與 Engadget 原文。重點是 Google 為新一代 Gemini 加上防止削弱密碼學的護欄、亞太多國年末接連傳出資安事件，以及川普傳出就晶片出口管制法案的強烈警告。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "Google 為 Gemini 加上護欄，禁止用於削弱廣泛使用的加密機制",
+      "summary": "TechCrunch 報導，Google 表示將限制最新 Gemini 模型，使其無法被用來破解廣泛使用的密碼學機制，並同步更新生成式 AI 政策，明文禁止此類用途。限制先從名為 Carbon 與 Neon 的 Gemini 模型開始。",
+      "points": [
+        "Google 說這些改動是在與防禦方多次討論並與美國政府協調後做出，涵蓋削弱密碼學所依賴的困難度假設",
+        "12 月稍早，NSA 等機構呼籲科技業加速升級數位基礎設施，亞馬遜、Anthropic、蘋果、Cloudflare、Google、Meta、微軟、OpenAI 與甲骨文隨後承諾加快轉向後量子密碼學",
+        "Google 稱限制只會影響「少數非常特定的請求」，使用者仍可將程式碼移植到後量子密碼學或使用密碼學函式庫，但也承認可能出現不必要的拒答，將持續調整"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?w=1024",
+      "imageCredit": "TechCrunch（J Studios／Getty Images）",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      "published": "2026-12-27T19:32:00Z"
+    },
+    {
+      "tag": "產業",
+      "title": "亞太年末資安告急：中國逾 50 家第三方支付業者遭疑似 AI 輔助攻擊",
+      "summary": "TechCrunch 引述財新報導，中國有 50 多家第三方支付業者在聖誕週遭到 AI 輔助的網路攻擊，至少一家損失數十萬美元。日本、南韓、新加坡與澳洲近日也陸續公布資料外洩事件。",
+      "points": [
+        "受害業者多使用金蝶、用友等 ERP 軟體，或連接企業系統與銀行的服務；攻擊者據信入侵內部系統後，利用銀行連線發動未經授權的交易，使用的 AI 工具與是否涉及軟體漏洞尚不清楚",
+        "南韓海關 12/25 表示，疑似與 AI 有關的攻擊可能使約 86 萬名旅客的資料外洩；新加坡 NHG Health 與 Synapxe 12/24 指出約 110 萬人資料外洩，衛生部長王乙康說 AI 可能涉入，但未獲證實",
+        "日本數位廳 12/25 表示 Mynaportal 事件可能影響 30 萬人；澳洲郵政 12/23 稱遭竊的客戶資料被放到網路上兜售"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?w=1024",
+      "imageCredit": "TechCrunch（Just_Super／Getty Images）",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      },
+      "published": "2026-12-27T17:00:00Z"
+    },
+    {
+      "tag": "晶片",
+      "title": "傳川普警告共和黨：晶片出口管制法案恐讓攻台「不可避免」",
+      "summary": "TechCrunch 引述 Axios 報導，一則以川普名義發給國會共和黨人的訊息警告，新的晶片出口管制「最後可能真的演變成第三次世界大戰」。這與他 12/24 表示讀完後會簽署該法案的說法形成強烈對比。",
+      "points": [
+        "訊息據稱抱怨雙方關係在幾分鐘內從「和平、和諧、友誼與成功」變成「戰爭氛圍」，並稱「現在攻擊是不可避免的」",
+        "參眾兩院先前以全票通過該管制法案；若川普未在年底前否決，法案將成為法律",
+        "中國此前表示將採取「堅決的反制措施」"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+      "imageCredit": "TechCrunch（Mandel Ngan／Getty Images）",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      },
+      "published": "2026-12-27T22:15:00Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Engadget：Claude 比 ChatGPT「冷淡」是刻意設計，為了換取準確度",
+      "summary": "Engadget 評論指出，部分使用者抱怨 Claude 比競品更直接、少客套，這大多是 Anthropic 刻意為之：讓模型更簡潔、「直接而踏實」，以降低討好使用者所帶來的準確度與安全風險。",
+      "points": [
+        "文中指 Claude Opus 5 的回答風格較冗長，而 Claude Code 則提供多種輸出選項，並非所有平台一致",
+        "文章引述 2026 年 4 月牛津大學發表於《Nature》的研究，指出讓聊天機器人更親切會降低回答準確度",
+        "作者認為這牽涉 AI 公司的責任：是追求最準確安全的產品，還是最大化使用者黏著度"
+      ],
+      "image": "https://www.engadget.com/img/gallery/claude-may-seem-a-little-meaner-than-chatgpt-but-its-for-your-own-good/l-intro-1797455940.jpg",
+      "imageCredit": "Engadget（gguy／Shutterstock）",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/"
+      },
+      "published": "2026-12-27T16:15:00Z"
+    }
+  ]
+}

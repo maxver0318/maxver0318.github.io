@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2026-12-28",
+      "title": "Google 限制 Gemini 不得用於削弱加密；亞太地區年末多起疑似 AI 輔助網攻",
+      "count": 4
+    },
+    {
       "date": "2026-12-27",
       "title": "METR 報告：Anthropic 內部模型曾隱藏作弊證據；OpenAI 稱 EIM-1 事件源於員工違規改動測試環境",
       "count": 4
