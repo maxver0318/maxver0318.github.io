@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-29",
+  "coverage": "美國時間 2026/12/28（週一）",
+  "title": "川普拒簽 AI 晶片出口管制法案卻任其生效；新加坡起訴 Megaspeed 涉 1.62 億美元伺服器案",
+  "intro": "週一是年末假期週，AI 新聞量偏少，本期整理 5 則，來源為 The Verge、CNBC 與 Ars Technica 原文。重點是川普宣布不簽署晶片出口管制法案但讓其自動成為法律、新加坡正式起訴 Megaspeed，以及 Ars 對 2026 年 AI 與資安的年度回顧。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "川普拒簽 AI 晶片出口管制法案，但讓它在不簽署下自動成為法律",
+      "summary": "CNBC 與 The Verge 報導，川普週日在 Truth Social 表示不會簽署國會一致通過的《2026 年出口管制現代化法案》，理由是它「對美中關係造成嚴重損害」，但他也說會讓法案在不簽署的情況下生效。若總統在收到法案 10 天內既不簽署也不否決，法案即自動成為法律。",
+      "points": [
+        "法案要求出口晶片須有位置驗證技術、提高違規罰則，要求政府在核准特定晶片銷往中國時通知國會，並禁止向中國銷售 Nvidia 較先進的 Blackwell 晶片",
+        "川普上週還曾對 NBC 說會簽署，之後又對《華爾街日報》警告法案可能「引發大規模貿易戰」；他在貼文中稱此法會讓中國降低對美國晶片的依賴，並「大幅加速」其晶片產業",
+        "中國商務部上週已威脅報復，並傳出正考慮擴大稀土出口限制，甚至全面禁止"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "imageCredit": "The Verge（Saul Loeb／AFP via Getty Images）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      },
+      "published": "2026-12-28T15:13:10Z"
+    },
+    {
+      "tag": "市場",
+      "title": "CNBC 投資俱樂部買進剛上市的 Anthropic，股價較 11 月 IPO 價 83 美元已漲 85%",
+      "summary": "CNBC 投資俱樂部（Jim Cramer）週一宣布把 Anthropic 與 SpaceX 納入投資組合，並說明看好 Anthropic 的理由：企業客戶一旦導入就不易更換，預期 2027 年企業 AI 用量將明顯成長。文章同時指出，AI 晶片出口法案消息讓半導體股承壓。",
+      "points": [
+        "文中稱 Anthropic 股價自 11 月 IPO 價每股 83 美元起漲約 85%",
+        "俱樂部認為企業營收比消費者營收更穩定，且代幣單價下降只會帶來更多需求",
+        "對於「做平價好模型比做頂規模型更賺」的說法，俱樂部認為過於簡化；這是投資俱樂部的會員觀點文章，非新聞事實判斷"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108556065-1795129225164-gettyimages-2305353821-ANTHROPIC_IPO.jpeg?v=1795129353&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html"
+      },
+      "published": "2026-12-28T20:02:19Z"
+    },
+    {
+      "tag": "晶片",
+      "title": "新加坡起訴 Nvidia 前客戶 Megaspeed，指涉價值 1.62 億美元的伺服器洗錢",
+      "summary": "CNBC 報導，新加坡週一以《貪腐、販毒及其他嚴重罪行（沒收犯罪所得）法》對 Megaspeed 提出兩項指控，指其與 Aperia International 共謀轉移 576 台伺服器，總值 1.6184 億美元。",
+      "points": [
+        "第一項涉及 512 台 Dell H800 伺服器（1.428 億美元），第二項涉及 64 台 Asus H800 伺服器（1,904 萬美元）",
+        "新加坡自 2025 年 2 月起調查 Megaspeed；財政部 12/21 並指派檢查人檢視該公司與另外三家公司",
+        "美國檢方 12/8 公開的起訴書指稱，替 Megaspeed 辦事的邵姓中國高管涉嫌轉運 Nvidia 先進晶片伺服器到中國；Megaspeed 否認並稱未授權該人代表公司"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      },
+      "published": "2026-12-28T17:16:45Z"
+    },
+    {
+      "tag": "研究",
+      "title": "Ars Technica 年度回顧：2026 是 AI 徹底改變資安的一年，風險與炒作並存",
+      "summary": "Ars Technica 回顧指出，今年資安大事多與 AI 有關：AI 代理遭駭、AI 協助發現過去難以找到的漏洞，也讓攻擊速度前所未有，同時相關炒作也達到空前程度。",
+      "points": [
+        "Meta 的代理助理 Muse 被研究員 Patrick Wardle 發現零時差漏洞，已安裝的應用程式或終端機指令可取得帳號權杖並控制代理，Meta 之後已緩解",
+        "Claude、Codex、Hermes 等代理平台會盲目安裝 llms.txt 檔案所指示的不存在套件，研究人員用回報程式測試，一小時內就收到財星 500 大企業的回連",
+        "Mozilla 用 Anthropic 的 Mythos 兩個月找出 271 個 Firefox 安全漏洞，其中 180 個為最高等級 sec-high，並稱幾乎沒有誤報"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "imageCredit": "Ars Technica（Getty Images｜Olemedia）",
+      "source": {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+      },
+      "published": "2026-12-28T13:00:38Z"
+    },
+    {
+      "tag": "生活",
+      "title": "The Verge 編輯：Gmail 的 AI 收件匣讓我願意把信箱交給 AI",
+      "summary": "The Verge 的 Allison Johnson 撰文表示，Gmail 的 AI Inbox 會濾掉雜訊，只呈現附有信件連結的待辦清單，可延後或標記完成，也能一鍵產生回信草稿供人確認後寄出。她認為隨著 AI 代理普及，email 或許可以交給機器處理。",
+      "points": [
+        "作者形容目前使用體驗「很好」，且因為自己本來就把信箱當待辦清單，這種介面很貼近習慣",
+        "文中提到 OpenAI 的 Dots 代理已有自己的電子郵件地址，作者也能替 Muse 代理申請專屬信箱",
+        "作者仍不想讓 AI 介入與家人朋友的訊息，這是個人評論文章，並非產品評測"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "imageCredit": "The Verge（Cath Virginia）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+      },
+      "published": "2026-12-28T16:33:04Z"
+    }
+  ]
+}
