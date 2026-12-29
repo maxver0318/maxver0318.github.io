@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2026-12-30",
+      "title": "Google 證實 Gemini 4 模型程式碼遭竊；Claude 桌面版偵測模組引爆隱私風波；AI 巨頭 2 月赴國會作證",
+      "count": 5
+    },
+    {
       "date": "2026-12-29",
       "title": "川普拒簽 AI 晶片出口管制法案卻任其生效；新加坡起訴 Megaspeed 涉 1.62 億美元伺服器案",
       "count": 5

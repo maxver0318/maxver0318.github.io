@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-30",
+  "coverage": "美國時間 2026/12/29（週二）",
+  "title": "Google 證實 Gemini 4 模型程式碼遭竊；Claude 桌面版偵測模組引爆隱私風波；AI 巨頭 2 月赴國會作證",
+  "intro": "週二是年末假期週，本期整理 5 則，來源為 CNBC 與 The Verge 原文。Alphabet 向 SEC 揭露 Gemini 4 兩款模型部分程式碼被駭客竊取；Anthropic 因 Claude Desktop 的偵測模組遭批評而終止測試；眾議院民主黨則宣布 2 月 9 日請五大 AI 業者執行長作證。",
+  "items": [
+    {
+      "tag": "產業",
+      "title": "Google 揭露駭客竊取 Gemini 4 Hydrogen 與 Carbon 兩款模型的部分程式碼",
+      "summary": "Alphabet 週二在向美國證管會（SEC）提交的文件中表示，駭客上週利用員工憑證漏洞入侵雲端測試環境，取得兩款 Gemini 模型版本的程式碼副本。Google 稱已封鎖攻擊者，並與執法單位合作調查。",
+      "points": [
+        "入侵發生在 12 月 24、25 日，涉及 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的版本程式碼",
+        "Google 表示沒有跡象顯示模型遭竄改、內部人員涉案，或客戶、使用者與訓練資料被未授權存取，也沒有未發表的次世代模型被存取",
+        "Alphabet 股價週二下跌 1.6%，CrowdStrike 與 Palo Alto Networks 股價上漲約 1.5%"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+      },
+      "published": "2026-12-29T16:11:44Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Claude 桌面版「Umber Finch」模組遭批像間諜軟體，Anthropic 終止測試並刪除資料",
+      "summary": "The Verge 與 CNBC 報導，開發者 WildVariable 發現 Claude Desktop 內有未公開的模組，會對電腦進行 153 項系統查詢並產生含 136 個欄位的報告。Anthropic 說明這是 12/15 至 12/27 間在不到 10% 的免費、Pro、Max 與 Ultra 帳號上執行的防詐騙測試，現已終止並移除程式碼。",
+      "points": [
+        "Anthropic 表示測試「沒有讀取你的對話、文件或任何你輸入的內容」，也未在 Team 與 Enterprise 帳號上執行",
+        "起因是偵測到帳號濫用激增，包括假帳號被轉賣給身處不支援地區或曾遭停權的使用者",
+        "Anthropic 承認該程式碼「範圍超出測試所需」，將刪除已收集資料，並承諾未來類似測試會更透明",
+        "Pragmatic Engineer 作者 Gergely Orosz 形容像「間諜軟體」，CrowdStrike 執行長 Kurtz 則說「信任是一滴滴累積、一桶桶流失」；Anthropic 股價週二上漲 1.5%"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "imageCredit": "The Verge",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      "related": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+        }
+      ],
+      "published": "2026-12-29T11:11:29Z"
+    },
+    {
+      "tag": "政策",
+      "title": "眾議院民主黨宣布 2 月 9 日請 Altman、Amodei、Musk 等 AI 巨頭出席聽證",
+      "summary": "CNBC 報導，即將接任眾議院能源與商業委員會主席的 Frank Pallone 宣布，Anthropic 的 Dario Amodei、Alphabet 的 Sundar Pichai、Meta 的 Mark Zuckerberg、OpenAI 的 Sam Altman 與 SpaceX 的 Elon Musk 已同意在 2 月 9 日出席作證。",
+      "points": [
+        "Pallone 表示國會有責任建立 AI 治理規則，期待業者能成為過程中的建設性參與者",
+        "民主黨在 2026 期中選舉於參眾兩院取得多數；眾院推定議長 Jeffries 12 月已公布 AI「權利法案」，重點包括 AI 安全、勞工保護與資安",
+        "參議員 Bernie Sanders 同日致函 Altman、Amodei、Musk、Pichai、Zuckerberg 與 Nadella，要求他們在未定日期公開作證，談 AI 對經濟、退休金、學校與醫院的威脅"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108383342-1791581771772-Untitled-1.jpg?v=1791581785&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+      },
+      "published": "2026-12-29T16:12:58Z"
+    },
+    {
+      "tag": "產業",
+      "title": "Meta 首席 AI 官 Alexandr Wang 私下談話外流：「人類很蠢」、AI 會比人更會經營事業",
+      "summary": "The Verge 引述《紐約時報》取得的錄音報導，Wang 在今年一場私人活動中對新創創辦人說，AI 終將超越人類能力，並使用了粗俗字眼形容人類。Wang 表示言論是在受邀探討挑釁性情境時所說、被斷章取義，並已公開道歉。",
+      "points": [
+        "錄音出自創投 Greenoaks 舉辦的非公開活動；該公司的 Neil Mehta 稱那是刻意探討挑釁性假設的練習",
+        "Wang 還批評 Meta 過去的 AI 工作，並稱去年的 Llama 4 是「壞模型」；他也說 AI 會取代人類勞工，但政府可重新分配財富",
+        "Wang 在推文中說「我為在私人活動中的用語道歉，那既愚蠢又錯誤」，並稱相信相關風險可被緩解"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "imageCredit": "The Verge（Bloomberg via Getty Images）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      },
+      "published": "2026-12-29T22:44:41Z"
+    },
+    {
+      "tag": "生活",
+      "title": "Sony 隱私政策更新：PlayStation 帳號個資自 9 月起可用於訓練 AI，且沒有明確退出方式",
+      "summary": "The Verge 報導，Sony 在 12 月 26 日寄給玩家的通知中說明，更新後的隱私政策允許以個資開發與訓練 AI 及機器學習模型，條款自 2026 年 9 月 29 日生效，但直到近期才通知用戶。",
+      "points": [
+        "網頁存檔顯示，AI 訓練相關條文在 9 月就已悄悄加入",
+        "Sony 通知稱「無需用戶採取任何動作」，所蒐集個資可能包含姓名、使用者名稱、電子郵件、地址、生日與帳單資訊等",
+        "Sony 目前沒有提供讓用戶排除於 AI 訓練資料之外的明確方式；The Verge 已向 Sony 詢問是否能退出"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "imageCredit": "The Verge（Alex Castro）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      },
+      "published": "2026-12-29T13:57:14Z"
+    }
+  ]
+}
