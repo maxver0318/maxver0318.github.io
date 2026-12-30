@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-31",
+  "coverage": "美國時間 2026/12/30（週三）",
+  "title": "Google 稱 Gemini 程式碼遭竊屬「重大」事件、FBI 據報介入；Oracle 擬借 157 億美元買 OpenAI 晶片；Claude Desktop 風波延燒",
+  "intro": "週三是年末假期週，新聞量偏少，本期整理 6 則，來源為 CNBC、The Verge 與 WIRED 原文。Google 向 SEC 把 Gemini 程式碼遭竊列為重大事件卻未說明影響；Oracle 據報向 Broadcom 融資最多 157 億美元購買 OpenAI 自研晶片；Anthropic 的 Claude Desktop 偵測測試風波持續延燒。其中 Claude 與亞洲銀行兩則為 CNBC 於美國 12/29 深夜發布的後續報導。",
+  "items": [
+    {
+      "tag": "產業",
+      "title": "Google 向 SEC 稱 Gemini 程式碼遭竊屬「重大」資安事件，卻未說明影響；FBI 據報介入",
+      "summary": "Alphabet 週二依 8-K 表單第 1.05 項（針對對投資人具重大性的資安事件）揭露 Gemini 程式碼遭竊，但未說明對營運或財務的影響，法律界人士因此直言「不知道重大性在哪裡」。The Verge 引述金融時報報導，FBI 正在協助調查。",
+      "points": [
+        "入侵的是一個隔離的雲端測試環境，內有 Gemini 4 Hydrogen 與 Gemini 4 Carbon；Carbon 於 10 月推出，Google 稱其為最強模型",
+        "申報文件未載明被竊的是哪些程式碼，也未說明是否包含模型權重；Google 拒絕進一步說明",
+        "Google 表示產品運作正常、客戶資料看似未受影響，也沒有證據顯示模型被竄改，並稱已看到多起針對 Google 與其他 AI 公司模型程式碼的竊取、蒸餾企圖",
+        "FBI 介入一事來自金融時報引述匿名人士，Google 未就被竊內容回應 The Verge"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108338700-1784743358981-gettyimages-2276601971-GOOGLE_IO.jpeg?v=1784743385&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+      },
+      "related": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        }
+      ],
+      "published": "2026-12-30T17:20:35Z"
+    },
+    {
+      "tag": "晶片",
+      "title": "Oracle 據報向 Broadcom 取得最高 157 億美元融資，買 OpenAI 自研 Jalapeño 晶片",
+      "summary": "The Information 報導，Oracle 安排向 Broadcom 借款最多 157 億美元，用來購買 OpenAI 的自研 Jalapeño 晶片，並可能轉租給 OpenAI。Oracle 與 Broadcom 在各自的監管文件中揭露了相同條件，但文件未點名對方或晶片。",
+      "points": [
+        "Oracle 可在 2029 年 3 月 29 日前分次動用，固定年利率 5.5%，每筆動用款在五年內按季攤還；截至 11 月 30 日尚無借款",
+        "The Information 指出實際採購金額可能超過貸款額度",
+        "Jalapeño 是 OpenAI 與 Broadcom 6 月公布的首款自研晶片，專為推論設計；Oracle 資料中心目前仍以 Nvidia GPU 為主",
+        "CNBC 已向 Oracle、Broadcom 與 OpenAI 請求回應"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080",
+      "imageCredit": "CNBC（路透社）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+      },
+      "published": "2026-12-30T06:23:11Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Claude Desktop 隱私風波持續發酵：用戶取消訂閱、同業酸言，專家要求獨立稽核",
+      "summary": "CNBC 追蹤報導 Anthropic 終止的 Claude Desktop 防詐騙測試。測試在 12/15 至 12/27 間於不到 10% 的 Free、Pro、Max 與 Ultra 帳號執行，蒐集裝置磁碟是否加密、是否使用 VPN 等資訊；Anthropic 稱未讀取對話或文件，但承認程式碼可存取的資料多於實際蒐集的範圍。",
+      "points": [
+        "Axios 報導有用戶因此取消訂閱；CrowdStrike 執行長 Kurtz 發文說信任「點滴累積、一桶桶流失」",
+        "Anthropic 另說明已終止 iOS 與 Android App 上的類似測試，並會在後續更新移除程式碼，且會刪除已蒐集資料（法律要求保留者除外）",
+        "通知中未說明是否事前告知用戶、能否退出，也未說明 7 月 Claude Code 類似事件後是否調整審查流程",
+        "資安顧問建議由獨立第三方稽核，驗證測試實際蒐集了什麼"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
+      "imageCredit": "CNBC（路透社）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+      },
+      "published": "2026-12-30T03:26:36Z"
+    },
+    {
+      "tag": "政策",
+      "title": "亞洲銀行接連遭網攻、今年約 2,000 萬美元被轉走，專家預期 2027 年轉帳會更慢",
+      "summary": "CNBC 統計，新加坡、印度、台灣與印尼四起銀行資安事件，今年造成約 2,000 萬美元未經授權轉帳（未計回收或賠償）。最新一起是 Maybank 新加坡網銀事件，138 個客戶帳戶共被轉走 22.7 萬新幣，銀行將賠償客戶；Maybank 並未說明事件是否涉及 AI。",
+      "points": [
+        "最大一起是印度 Bank of Maharashtra，警方稱 12 月中約 1,000 萬美元被轉走；台灣永豐銀行 11 月約 127 萬美元，已賠償 418 位客戶",
+        "CrowdStrike 告訴 Axios，10、11 月觀察到約 600 起 AI 輔助入侵；華爾街日報報導，美國數家大型銀行認為中國等國家級駭客是近期 AI 輔助攻擊的主要來源之一",
+        "新加坡數位發展部長 Josephine Teo 12/11 表示，9 月以來通報的資安事件月均量是 1～8 月的三倍",
+        "新加坡銀行公會表示銀行可能採取更多預防措施，專家預期銀行會更常啟用轉帳等待期等防詐機制，「銀行會變慢一點」"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&w=1920&h=1080",
+      "imageCredit": "CNBC",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+      },
+      "published": "2026-12-30T01:42:42Z"
+    },
+    {
+      "tag": "研究",
+      "title": "WIRED：AI 代理人的「記憶」讓個資蒐集進入新階段，連寄信給你的人都被一併看見",
+      "summary": "WIRED 指出，隨著用戶把信箱、訊息與檔案接上 AI 代理人，並啟用會自動更新的記憶功能，AI 累積的個人輪廓可能比傳統廣告資料庫更完整。EPIC 資深顧問表示，寄信給你的人並沒有同意自己的訊息被送進 AI 系統。",
+      "points": [
+        "Claude 可記住使用者的「角色、專案與工作脈絡」，OpenAI 說明書指出 Gmail 等連結 App 的內容可用於建構 ChatGPT 記憶；Meta 的 Muse 代理人會替用戶生活中的每個人建立一頁資料",
+        "馬克斯・普朗克軟體系統研究所研究把這種蒐集稱為「演算法自畫像」，並發現多數記憶由 AI 自動產生",
+        "目前主要 AI 公司中只有 OpenAI 把記憶用於廣告（需開啟個人化廣告）；OpenAI 表示廣告主不會取得對話或記憶",
+        "記憶可在設定中關閉或編輯"
+      ],
+      "image": "https://media.wired.com/photos/6b1c0a862209bfc9366f597d/191:100/w_1280,c_limit/Security_AI%20Agents%20Are%20Destroying%20Privacy%20In%20Whole%20New%20Ways_v1.jpg",
+      "imageCredit": "WIRED（Jobanny Cabrera／Getty Images）",
+      "source": {
+        "name": "WIRED",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+      },
+      "published": "2026-12-30T11:00:00Z"
+    },
+    {
+      "tag": "生活",
+      "title": "Google 將在 1 月底移除 Pixel 10／11 的 AI 功能 Camera Coach",
+      "summary": "Google 寄信通知用戶，Pixel 相機 App 內的 AI 拍照建議功能 Camera Coach 將在 2027 年 1 月 31 日自動移除。這是 Pixel 10 發表時主打的 AI 功能中，繼 Daily Hub 之後第二個被撤下的；Google 對 Android Authority 表示原因是使用率有限。",
+      "points": [
+        "影響 Pixel 10 與 Pixel 11 系列，既有照片與影片不受影響",
+        "Camera Coach 會分析鏡頭畫面，建議換角度、移除干擾物等",
+        "The Verge 評論這對 Google 的「產品墳場」形象不利"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "imageCredit": "The Verge（Allison Johnson）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+      },
+      "published": "2026-12-30T11:00:48Z"
+    }
+  ]
+}

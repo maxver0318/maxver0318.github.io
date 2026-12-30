@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2026-12-31",
+      "title": "Google 稱 Gemini 程式碼遭竊屬「重大」事件、FBI 據報介入；Oracle 擬借 157 億美元買 OpenAI 晶片；Claude Desktop 風波延燒",
+      "count": 6
+    },
+    {
       "date": "2026-12-30",
       "title": "Google 證實 Gemini 4 模型程式碼遭竊；Claude 桌面版偵測模組引爆隱私風波；AI 巨頭 2 月赴國會作證",
       "count": 5
