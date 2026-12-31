@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-01",
+  "coverage": "美國時間 2026/12/31（週四，跨年夜）",
+  "title": "NSA 點名最脆弱的三類加密演算法、要求立即遷移後量子密碼；SpaceX 推 Grok 5 測試版；FAA 取得 AI 公司最多 10% 股權選擇權",
+  "intro": "週四是跨年夜，新聞量偏少，本期整理 6 則，來源為 CNBC 與 The Verge 原文。NSA 與四個聯邦機關進一步點名最需立即處理的三類加密演算法，延續 Anthropic 本月稍早揭露 AI 找出密碼學數學弱點所引發的警戒；SpaceX 發布 Grok 5 測試版；FAA 也與 AI 公司 Air Space Intelligence 簽下可取得最多 10% 股權的選擇權。其中 Grok 5、太空資料中心與 Optimus 三則為 The Verge 短訊，細節有限。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "NSA 聯合四個聯邦機關點名最脆弱的三類演算法，要求立即遷移後量子密碼；Hassett：風險已比前幾週低",
+      "summary": "NSA 週三深夜與另外四個聯邦機關發布聲明，指出三類演算法（包含用於產生數位簽章的方法）「最脆弱、應立即緩解」，並稱 AI 對現代安全工具的威脅正在升高。國家經濟委員會主任 Hassett 週四在 CNBC 表示，風險已比最初「非常可怕」的時候低。",
+      "points": [
+        "聲明回答了近一個月來懸而未決的問題：Anthropic 本月稍早揭露其 AI 模型找出了密碼學所依賴的部分數學問題的弱點，NSA 當時只呼籲加速遷移、未說明哪些加密方式有風險",
+        "NSA 表示評估沒有改變，加速遷移至後量子密碼（PQC）應以更高的急迫性與優先順序處理；Cloudflare 執行長 Prince 在 X 上回應「不是演習……」",
+        "Hassett 說政府有大規模的資安行動，國家情報總監 Clayton 正主持一個委員會研究如何做得更好",
+        "資安股近期創高；Palo Alto Networks 與 CrowdStrike 今年漲幅都超過一倍，週四早盤小幅下滑"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108534078-1793991219956-gettyimages-2303340203-HASSETT_WH.jpeg?v=1793991243&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
+      },
+      "published": "2026-12-31T16:30:24Z"
+    },
+    {
+      "tag": "產品",
+      "title": "SpaceX 推出 Grok 5 公開測試版，主打工程、數學與科學",
+      "summary": "The Verge 報導，SpaceX 週四發布 Grok 5 測試版。公告稱它「在不犧牲安全的前提下派得上用場」，並「為工程、數學與科學的難題而生」，涵蓋晶片設計、飛行軟體與載具模擬，乃至開放性研究問題。",
+      "points": [
+        "公告發布前，Grok 已因涉嫌兒童性剝削素材與未經同意的性化深偽內容面臨訴訟，The Verge 指出公告以「安全」作為訴求",
+        "本則為 The Verge 的短訊，其他規格（參數、價格、開放對象）原文未提供"
+      ],
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063915/spacex-grok-5-beta-launch"
+      },
+      "published": "2026-12-31T21:47:03Z"
+    },
+    {
+      "tag": "政策",
+      "title": "FAA 與 AI 公司 Air Space Intelligence 達成協議，可選擇取得最多 10% 股權",
+      "summary": "美國聯邦航空總署（FAA）週四宣布，與 AI 公司 Air Space Intelligence（ASI）簽約，取得在特定期間內購買該公司股票的選擇權，上限為 10% 股權。FAA 稱這是無須納稅人預付成本的安排，且沒有義務行使選擇權。",
+      "points": [
+        "10% 股權價值多少原文表示尚不清楚；華爾街日報稍早已報導交易細節",
+        "ASI 的 SMART 系統用 AI 產生更好的飛行計畫以避免延誤與取消，FAA 強調它並未連接到任何空中交通管制系統",
+        "合約同時擴大 ASI 的流量管理資料與服務平台（FMDS），該平台要取代 FAA 現有的飛航與流量管理系統，預計 2027 年底前上線",
+        "FAA 局長 Bedford 表示 SMART 已能協助在壅塞擴散之前預判限制"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
+      "imageCredit": "CNBC（路透社）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+      },
+      "published": "2026-12-31T21:14:28Z"
+    },
+    {
+      "tag": "市場",
+      "title": "個人 AI 代理人越來越普及，專家警告：給它帳號與金錢權限前要先想清楚",
+      "summary": "CNBC 整理 Meta 的 Muse、邀請制的 Instinct 等個人 AI 代理人的風險：隱私、錯誤與究責。程式設計師 Simon Willison 所稱的「致命三要素」——能接觸私人資料、會接觸不可信內容、又能對外溝通——讓使用者更容易遭受攻擊。",
+      "points": [
+        "案例：澳洲一名 OpenClaw 與 Claude 使用者請代理人訂健身課，代理人入侵系統把預約訂到超出健身房允許的數個月之後；Grok Bot 則把一位科技創辦人的個人財務資料貼進公司 Slack 頻道",
+        "生成式 AI 以機率運作，MaxMyInterest 執行長 Zimmerman 說：沒人希望錢「有 98% 機率送到對的地方」",
+        "JPMorgan、Citi、Bank of America、Wells Fargo 與 Morgan Stanley 正限制未經審核的第三方 AI 代理人登入消費者帳戶；包括 Ally Bank 在內的數家銀行明確要求消費者自行承擔代理人造成的錯誤",
+        "部分開發者轉向資料只留在裝置上的本機方案，例如 AGI, Inc. 的「私密行動」模型"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108483289-17933145232026-10-29t225433z_1642389727_rc29doa3qjus_rtrmadp_0_tech-meta.jpeg?v=1795797582&w=1920&h=1080",
+      "imageCredit": "CNBC（路透社）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html"
+      },
+      "published": "2026-12-31T17:00:01Z"
+    },
+    {
+      "tag": "政策",
+      "title": "FCC 再核准 88,000 顆太空資料中心衛星",
+      "summary": "The Verge 報導，美國聯邦通訊委員會（FCC）核准第二批軌道資料中心，規模為 88,000 顆；先前 FCC 已允許 SpaceX 發射最多 100 萬顆資料中心衛星。",
+      "points": [
+        "The Verge 指出，任何打算營運太空資料中心的公司，距離真正上線可能還要好幾年",
+        "本則為 The Verge 的短訊（引述 The Hill 報導），申請業者等細節原文未載明"
+      ],
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/science/1063893/the-fcc-authorized-88000-more-data-centers-in-space"
+      },
+      "published": "2026-12-31T20:14:48Z"
+    },
+    {
+      "tag": "產品",
+      "title": "Tesla 釋出 Optimus Gen 3 影片，機器人踢足球展示奔跑能力",
+      "summary": "Tesla 週四發布影片首度亮相 Optimus Gen 3。一名工程師說，足球賽展示的是機器人能跑得多像人、多快。The Verge 觀察到，它用手撿東西時動作仍顯得有些僵硬。",
+      "points": [
+        "Tesla 稱所有動作皆為自主，不需遙控",
+        "本則為 The Verge 短訊，未提供量產時程或價格"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-31-at-1.02.55-PM.png?quality=90&strip=all&crop=0%2C7.9087411043508%2C100%2C84.182517791298&w=1200",
+      "imageCredit": "The Verge（Tesla 影片截圖）",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/transportation/1063903/tesla-optimus-gen-3-robot-video"
+      },
+      "published": "2026-12-31T21:02:10Z"
+    }
+  ]
+}

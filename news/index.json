@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2027-01-01",
+      "title": "NSA 點名最脆弱的三類加密演算法、要求立即遷移後量子密碼；SpaceX 推 Grok 5 測試版；FAA 取得 AI 公司最多 10% 股權選擇權",
+      "count": 6
+    },
+    {
       "date": "2026-12-31",
       "title": "Google 稱 Gemini 程式碼遭竊屬「重大」事件、FBI 據報介入；Oracle 擬借 157 億美元買 OpenAI 晶片；Claude Desktop 風波延燒",
       "count": 6
