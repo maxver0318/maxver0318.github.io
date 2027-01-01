@@ -1,6 +1,11 @@
 {
   "issues": [
     {
+      "date": "2027-01-02",
+      "title": "紐約 RAISE Act 生效，AI 大廠須在 72 小時內通報重大安全事件；Anthropic 再曝使用者資料誤傳給詐欺偵測廠商 Sift",
+      "count": 3
+    },
+    {
       "date": "2027-01-01",
       "title": "NSA 點名最脆弱的三類加密演算法、要求立即遷移後量子密碼；SpaceX 推 Grok 5 測試版；FAA 取得 AI 公司最多 10% 股權選擇權",
       "count": 6

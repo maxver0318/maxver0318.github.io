@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-02",
+  "coverage": "美國時間 2027/01/01（週五，元旦）",
+  "title": "紐約 RAISE Act 生效，AI 大廠須在 72 小時內通報重大安全事件；Anthropic 再曝使用者資料誤傳給詐欺偵測廠商 Sift",
+  "intro": "週五是美國元旦假日，新聞量偏少，本期只整理 3 則，來源為 CNBC、Engadget 與 TechCrunch 原文。紐約州的 RAISE Act 與伊利諾州的類似法律同日生效，要求大型 AI 開發商通報重大安全事件；Anthropic 則在幾天前移除裝置指紋程式碼後，又承認部分 Claude 使用者資料被「非預期」傳給詐欺偵測廠商。另有一則 TechCrunch 整理社群平台如何讓使用者自己調整推薦演算法。",
+  "items": [
+    {
+      "tag": "政策",
+      "title": "紐約 RAISE Act 生效：Anthropic、Google、Meta、OpenAI 等須在 72 小時內通報重大 AI 安全事件",
+      "summary": "紐約州的《負責任 AI 安全與教育法》（RAISE Act）於週五生效，是目前全美最嚴格的 AI 安全法規之一，要求主要模型開發商通報安全事件。伊利諾州的類似法律同日生效。",
+      "points": [
+        "依紐約州金融服務廳下的 DIGIT 表示，Anthropic、Google、Meta、Microsoft、OpenAI 與 SpaceX Super Intelligence（前 xAI）已登記為大型前沿開發商，須遵守新規",
+        "重大安全事件須在發現後 72 小時內通報 DIGIT，遠短於加州現行的 15 天；若事件造成迫在眉睫的人身危險，須在 24 小時內通知公共安全機關（紐約、伊利諾與加州相同）",
+        "伊利諾州的法律另要求 2028 年前完成第三方稽核並公布風險緩解計畫",
+        "OpenAI 正式支持這項法案；Anthropic 起初稱部分定義過於寬泛，後於 2025 年 12 月州長 Hochul 簽署時公開支持；由 OpenAI 高層與 a16z 出資的超級政治行動委員會 Leading the Future 則曾花超過 800 萬美元反對法案發起人 Bores"
+      ],
+      "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+      "imageCredit": "CNBC（Getty Images）",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+      },
+      "published": "2027-01-01T11:00:01Z"
+    },
+    {
+      "tag": "產業",
+      "title": "Anthropic 坦承：Claude 使用者的對話標題與部分定位資料「非預期」傳給詐欺偵測廠商 Sift",
+      "summary": "Engadget 報導，Anthropic 在支援文章中表示，「最近發現」聊天、專案與 artifact 的標題被非預期地傳給其詐欺偵測廠商 Sift，行動版在「少數情況」下也傳了定位資料。這發生在 Anthropic 因輿論壓力移除 Claude 應用程式裝置指紋程式碼的幾天後。",
+      "points": [
+        "Anthropic 稱 Sift 保證對話標題未被用於訓練其模型，也未與 Claude API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、終端機版 Claude Code 等服務共享",
+        "受影響範圍：網頁版與桌面版 Claude（所有方案，2024 年 6 月至 2026 年 12 月）、網頁版 Claude Code（2026 年 1～5 月）等；帶有預填提示的連結網址也被誤傳；若使用者曾授權行動版存取定位，Sift 可能在 2025 年 9 月至 2026 年 7 月間取得裝置位置",
+        "Anthropic 表示「Sift 不需要這些資料，我們不該傳送」，正修正問題並請 Sift 刪除相關資料，也正稽核與其他廠商共享的資料",
+        "文中未提受影響人數，也未說明是否會直接通知使用者；Anthropic 建議行動版更新到 1.260709 版以上，網頁與桌面版使用者重新整理分頁並重啟"
+      ],
+      "image": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
+      "imageCredit": "Engadget（Shutterstock）",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+      },
+      "related": [
+        {
+          "name": "Engadget（前情：移除裝置指紋程式碼）",
+          "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+        }
+      ],
+      "published": "2027-01-01T22:36:00Z"
+    },
+    {
+      "tag": "生活",
+      "title": "Threads、Instagram、TikTok、Bluesky 都讓使用者自己調整推薦演算法",
+      "summary": "TechCrunch 整理各大社群平台近來推出的演算法控制工具，其中部分借助 AI，讓動態消息從「一體適用的電視頻道」轉向更像串流服務。文章也指出，可調整的動態對平台而言同樣是提高互動的手段。",
+      "points": [
+        "Threads：2026 年 2 月推出「Dear Algo」，6 月加入私下設定的「Your Algo」，可要求某主題增減，效果持續 1、3 或 7 天",
+        "Instagram：「Your Algorithm」2025 年 12 月先用於 Reels，2026 年 6 月擴及動態、探索與 Reels",
+        "TikTok：「Manage Topics」於 2024 年推出，2025 年加入以 AI 連帶過濾相關字詞的智慧關鍵字過濾；Bluesky 則有獨立開發者打造的自訂動態消息市集與「Interests」分頁"
+      ],
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+      },
+      "published": "2027-01-01T18:00:00Z"
+    }
+  ]
+}
